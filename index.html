@@ -134,16 +134,16 @@
 			}
 			function Load_iew(s)
 			{
-    		const id = Object.entries(s).reduce((a, b) =>
-        	a[1].day > b[1].day ? a : b
-    		);
+		const id = Object.entries(s).reduce((a, b) =>
+	a[1].day > b[1].day ? a : b
+		);
 				let i=document.createElement("iframe");
 				i.src=`https://embed.nicovideo.jp/watch/${id[1].nicovideo}/`
 				i.style.width="400px";
 				i.style.height="250px"
 				i.onerror = () => {
-        	console.error("ニコニコ動画の埋め込みスクリプトを読み込めませんでした");
-    		};
+	console.error("ニコニコ動画の埋め込みスクリプトを読み込めませんでした");
+		};
 				document.getElementById("nicovideo_pleyer").appendChild(i);
 			}
 			LoJson();

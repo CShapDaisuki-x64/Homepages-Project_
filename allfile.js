@@ -2,6 +2,11 @@ const my_path = window.location.origin;4
 const loot_path = String(window.location.href).slice(my_path.length);
 export function open_main()
 {
+	let info_info=document.querySelectorAll('.info_info,.info_vex,.info_exp,.info_ok');
+	for(let i=0;i<info_info.length;i++)
+	{
+		info_info[i].innerHTML="<div class='info_head'></div>"+info_info[i].innerHTML;
+	}
 	if(document.querySelector("header")&&document.querySelector("footer"))
 	{
 	const roop=loot_path.split("/").filter(x => x !== ""&& x !== "index.html"&& x !== "index");
@@ -347,7 +352,39 @@ document.addEventListener("fullscreenchange", () =>
 
 				requestAnimationFrame(restore);
 		}
-});
+})
+	console.log("%c■","color:#f00;font-size:32px;");
+	console.log("%c■","color:#ff0;font-size:32px;");
+	console.log("%c■","color:#0f0;font-size:32px;");
+	console.log("%c■","color:#0ff;font-size:32px;");
+	console.log("%c■","color:#00f;font-size:32px;");
+	console.log("%c■","color:#f0f;font-size:32px;");
+	console.log(`%c
+                                              rr
+                                           t999Pr
+                                         rZ99999w4vr
+                                      rS99999Swlwkr
+                                      y99999P47nAi
+                                    t999999X3z4l
+                                  rk99999PAuXur
+                                rh9999992u3ur
+                               t999995Aa5uL
+                             v9999999kASu
+                           r999999w5YPkr
+                         rw999999PAAP1
+                        i99999F9v4yv
+                      7999999P7vPA
+                    rX999999999Pr
+                  r49999999999i
+                 r9999999999T%c
+                rFrF999999kr
+               aaaar1S9Zr
+               %cr%caaaaarrr
+              %c68trr r
+             z8vr
+`,"color:#0f0;","color:#ffe6a6","color:#000","color:#ffe6a6","color:#000");
+	console.log("%c趣味プログラマー人間","color:#0ff;font-size:32px;")
+	console.log("%cあなたは開発者ですね？\n%cよ%cく%cこ%cの%cイ%cー%cス%cタ%cー%cエ%cッ%cグ%cを%c見%cつ%cけ%cま%cし%cた%cね%c。","font-size:32px;","color:#f00;","color:#ff0;","color:#0f0;","color:#0ff","color:#55f;","color:#f0f;","color:#f00;","color:#ff0;","color:#0f0;","color:#0ff","color:#55f;","color:#f0f;","color:#f00;","color:#ff0;","color:#0f0;","color:#0ff","color:#55f;","color:#f0f;","color:#f00;","color:#ff0;","color:#0f0;");
 }
 export function footer(fun_pass,fun_id)
 {
@@ -518,13 +555,13 @@ window.sharePage=sharePage;
 export function my_copy(my_copy)
 {
 	 navigator.clipboard.writeText(my_copy).then(
-    () => {
+() => {
 			infodialog("ok","コピーができました");
-    },
-    () => {
+},
+() => {
 			infodialog("exp","コピーに失敗しました");
-    },
-  );
+},
+);
 }
 window.my_copy=my_copy;
 export function infodialog(tmpa,tmpb)

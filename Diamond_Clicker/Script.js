@@ -1,272 +1,72 @@
-//一般
-if(localStorage.getItem('Site_OK')?.length>=1)
-{
-	let bur = document.createElement('dialog');
-	bur.id="bur";
-	bur.style="position:fixed;bottom:0px;left:0px;right:0px;margin:0px;width: 100%;";
-	bur.innerHTML=`<iframe width="200" height="300px" src='/license.js.html'><a href='/license.html'>iframe対応してない人はここ</a></iframe><button onclick="localStorage.removeItem('Site_OK');this.closest("dialog").close();this.closest("dialog").remove();">OK</button>`;
-	document.body.appendChild(bur);
-	bur.show();
-}
-
-let Main = 0;
-const Main_Save = localStorage.getItem("Main");
-let Ck = 1;
-const Ck_Save = localStorage.getItem("Ck");
-let S = 0;
-const S_Save = localStorage.getItem("S");
-let Main_Plus = 0;
-const Main_Plus_Save = localStorage.getItem("Main_Plus")
-let Ck_Plus = 1;
-const Ck_Plus_Save = localStorage.getItem("Ck_Plus");
-let S_Plus = 1;
-let tense = 0;
-const tense_save = localStorage.getItem("tense")
-const S_Plus_Save = localStorage.getItem("S_Plus");
+import * as allfile from './allfile.js';
+const load_data=allfile.load();
+let Main = Number(load_data.Main);
+let Ck = Number(load_data.Ck);
+let S = Number(load_data.S);
+let Ck_Plus = Number(load_data.Ck_Plus);
+let S_Plus = Number(load_data.S_Plus);
+let tense=Number(load_data.tense);
 const ShopBox = document.querySelector('.ShopBox');
-let $Ck = 0;
-let $S = 0;
-const $Ck_Save = localStorage.getItem("$Ck")
-const $S_Save = localStorage.getItem("$S");
-const $_Shop_Items_$ = {
-	Tsuruhashi:{Text:"つるはし",Default:10,Money:1,Ck:1,S:0.1,Img:"img/thuruhashi.webp",Title:"今まで素手で掘ってたの？"},
-	Doriru:{Text:"ドリル",Default:100,Money:1,Ck:10,S:1,Img:"img/doriru.webp",Title:"文明の利器"},
-	kojou:{Text:"工場",Default:1500,Money:1,Ck:100,S:15,Img:"img/kojou.webp",Title:"大量生産大量消費"},
-	inbou:{Text:"秘密結社",Default:10000,Money:1,Ck:1500,S:100,Img:"img/inbouron.webp",Title:"需要を絞り供給増やす"},
-	kodai:{Text:"古代の機械",Default:350000,Money:1,Ck:150000,S:9000,Img:"img/kodai.webp",Title:"この古代の機械には、謎の文字が記されてた"},
-	mahou:{Text:"魔法の杖",Default:5000000,Money:1,Ck:1000000,S:50000,Img:"img/Mahou.webp",Title:"魔法と科学は紙一重"},
-	torakku:{Text:"運送会社",Default:15000000,Money:1,Ck:1000000,S:100000,Img:"img/torakku.webp",Title:"ダイヤを運べ！通販の波に乗れ！"},
-	ai:{Text:"AI",Default:99999999,Money:1,Ck:10000000,S:150000,Img:"img/Ai.webp",Title:"AIに管理してもらおう！ "},
-	robot:{Text:"ロボット",Default:150000000,Money:1,Ck:15000000,S:300000,Img:"img/robot.webp",Title:"AI+体=最強 "},
-	erabutsu:{Text:"蛛臥黄蠕｡莉戊・縺ｮ譎ゆｽ咲･",Default:999999999,Money:1,Ck:77777777,S:999999,Img:"img/erabutsu.webp",Title:"溘ｊ繧偵○繧薙〒縺上ｌ"}
-}
+let $Ck = Number(load_data.$Ck);
+let $S = Number(load_data.$S);
+let Shop_Items=await allfile.load_shop("./sh_item.json","Shop_Items");
+const html_id_MainP=document.getElementById("MainP");
+const html_id_MainButton=document.getElementById("MainButton");
+console.log(load_data);
+console.log(Main);
+console.log(Shop_Items);
+setInterval(()=>{
+	Main+=(S+$S)/10;
+	Load_Text();
+},100);
+setInterval(()=>{
+	save();
+},10000);
+function save()
 {
-	const textarea = document.querySelector('#textarea');
-	document.querySelector('#file_load').addEventListener('change', e => {
-		var i = confirm("本当に読み込みしますか\nする場合は現在のデータが全てなくなります\nまた、外部から取得したJSONの場合は注意事項を\n理解した上で読み込むか判断して下さい");
-		if (i)
+	localStorage.setItem("Main",Main);
+	localStorage.setItem("Ck",Ck);
+	localStorage.setItem("S",S);
+	localStorage.setItem("Ck_Plus",Ck_Plus);
+	localStorage.setItem("S_Plus",S_Plus);
+	localStorage.setItem("tense",tense);
+	localStorage.setItem("$Ck",$Ck);
+	localStorage.setItem("$S",$S);
+	localStorage.setItem("Shop_Items",JSON.stringify(Shop_Items));
+}
+function Shop(id)
+{
+		if(Main>=Shop_Items[id].Default*Shop_Items[id].Money)
 		{
-			if (e.target.files[0])
-			{
-				const file = e.target.files[0];
-				const reader = new FileReader();
-				reader.onload = e => {
-				console.log("\`"+e.target.result+"\`");
-				JSONin(e.target.result)
-				Load();			 // localStorageから最新の値をゲーム変数に読み込む
-				Shop_Items = Load_Shop_Items(); // ショップアイテムも再読み込み
-				TextLoad();		 // ダイヤ数のテキスト表示を更新
-				Shop_Text();
-				};
-				reader.readAsText(file);
-			}
-		}
-		}
-	);
-}
-function JSONup()
-{
-	Save();
-	const localStorageData = {};
-	const keys=
-		[
-			"Ck",
-			"Main",
-			"S",
-			"Shop_Items",
-			"tense",
-			"Ck_Plus",
-			"S_Plus",
-			"$Tensei_Shop_Items",
-			"$Ck",
-			"$S"
-		];
-	for (const key of keys)
-	{
-		const value =localStorage.getItem(key);
-		if(value!==null)
-		{
-			localStorageData[key] = value;
-		}
-	}
-	console.log(JSON.stringify(localStorageData,null,0));
-	const jsonString = JSON.stringify(localStorageData, null, 2);
-	const blob = new Blob([jsonString], { type: "application/json" });
-
-	const url = URL.createObjectURL(blob);
-	const link = document.createElement("a");
-	link.href = url;
-	link.download = "Diamond_Clicker_data.json";
-	link.click();
-}
-function JSONin(JSONs)
-{
-	try
-	{
-	const data = JSON.parse(JSONs);
-	for (const [key, value] of Object.entries(data))
-	{
-		localStorage.setItem(key, value);
-	}
-		 window.location.reload();
-	console.log("データのインポートが成功しました。");
-	}
-	catch (error)
-	{
-
-	}
-}
-function Load_Shop_Items() {
-	let saved_Items = JSON.parse(localStorage.getItem('Shop_Items'));
-
-	if (saved_Items) {
-		Object.keys($_Shop_Items_$).forEach(key => {
-			if (!saved_Items[key]) {
-				saved_Items[key] = JSON.parse(JSON.stringify($_Shop_Items_$[key]));
-			} else {
-				Object.keys($_Shop_Items_$[key]).forEach(prop => {
-					if (saved_Items[key][prop] === undefined) {
-						saved_Items[key][prop] = $_Shop_Items_$[key][prop];
-					}
-				});
-			}
-		});
-		return saved_Items;
-	} else {
-		return JSON.parse(JSON.stringify($_Shop_Items_$));
-	}
-}
-let Shop_Items = Load_Shop_Items();
-const Shop_Items_Save = localStorage.getItem('Shop_Items');
-function Shop_Del()
-{
-	Object.values(Shop_Items).forEach(item => {
-		item.Money=1;
-	})
-}
-function deletes()
-{
-	document.getElementById('Setting_Del_01_Audio').currentTime = 0; //連続クリックに対応
-	document.getElementById('Setting_Del_01_Audio').play();
-	var result = confirm('本当に削除しますか？');
-	if (result)
-	{
-		document.getElementById('Setting_Del_02_Audio').currentTime = 0; //連続クリックに対応
-		document.getElementById('Setting_Del_02_Audio').play();
-		var gati = confirm("本当に本当に削除しますか？！")
-		if (gati)
-		{
-			localStorage.removeItem("Ck");
-			localStorage.removeItem("Main");
-			localStorage.removeItem("S");
-			localStorage.removeItem("Shop_Items");
-			localStorage.removeItem("tense");
-			localStorage.removeItem("Ck_Plus");
-			localStorage.removeItem("S_Plus");
-			localStorage.removeItem("$Tensei_Shop_Items");
-			localStorage.removeItem("$Ck");
-			localStorage.removeItem("$S");
+			Ck+=Shop_Items[id].Ck * Ck_Plus;
+			S+=Shop_Items[id].S * S_Plus;
+			Main-=Shop_Items[id].Default*Shop_Items[id].Money;
 			document.getElementById('Shop_Ok_audio').currentTime = 0; //連続クリックに対応
 			document.getElementById('Shop_Ok_audio').play();
-			alert("削除できました");
-			window.location.reload();
-		}
-
-	}
-}
-function dels()
-{
-	Main = 0;
-	Ck = 1;
-	S = 0;
-	Shop_Del();
-}
-function TimerOne()
-{
-	Main = Main + ((S+$S)/10);
-	TextLoad();
-}
-setInterval(TimerOne, 100);
-function timertowtow()
-{
-	Shop_Text();
-}
-setInterval(timertowtow, 1000);
-function TimerTwo()
-{
-	Save();
-	TextLoad();
-}
-setInterval(TimerTwo, 60000);
-function MainAtag_Click()
-{
-	document.getElementById('MainA_audio').currentTime = 0; //連続クリックに対応
-	document.getElementById('MainA_audio').play();
-	Main = Main + (Ck + $Ck);
-	TextLoad();
-}
-function TimerMm()
-{
-	Save();
-	TextLoad();
-	console.log("a");
-}
-setInterval(TimerMm, 60000);
-function Save()
-{
-	localStorage.setItem('Main', Main);
-	localStorage.setItem('Ck', Ck);
-	localStorage.setItem('S', S);
-	localStorage.setItem('Shop_Items', JSON.stringify(Shop_Items));
-	localStorage.setItem('tense',tense);
-}
-function TextLoad()
-{
-	document.getElementById('MainP').innerHTML =
-		Main.toFixed(2) +
-		"ダイヤ <br>" +
-		(Ck+$Ck).toFixed(2) +
-		"ダイヤ/クリック<br>" +
-		(S+$S).toFixed(2) +
-		"ダイヤ/秒";
-}
-function Shop(yen,Money,CKK,SS)
-{
-		if(Main >= yen * Money)
-		{
-			Ck = Ck + (CKK * Ck_Plus);
-			S = S + (SS * S_Plus);
-			Main = Main - (yen * Money);
-			document.getElementById('Shop_Ok_audio').currentTime = 0; //連続クリックに対応
-			document.getElementById('Shop_Ok_audio').play();
-			return yen * 1.5;
+			Shop_Items[id].Money*=1.5;
 		}
 		else
 		{
 			document.getElementById('Shop_No_audio').currentTime = 0;
 			document.getElementById('Shop_No_audio').play();
 		}
-	return yen;
-	Save();
-	TextLoad();
 }
-function Shop_Text()
+function Shop_Button()
 {
-	ShopBox.innerHTML = '';
-	Object.keys(Shop_Items).forEach(key => {
-		const item = Shop_Items[key];
-
-		// ボタン要素を作成
-		const btn = document.createElement('button');
-		btn.id = key;
-		// ボタンに表示するテキストを設定
-		// 例：つるはし (10ダイヤ)
-		btn.innerHTML = "<img src="+ item.Img + ">" + "<p>" + item.Text +
-			":" + ((item.Default * item.Money).toFixed(0)) +
-			"ダイヤ<br>" +
-			"一クリック毎に手に入るダイヤを" + (item.Ck * Ck_Plus) + "追加する<br>" +
-			"一秒毎に手に入るダイヤを" + (item.S * S_Plus) + "追加する</p>";
-		btn.setAttribute('title', item.Title);
+	ShopBox.innerHTML="";
+	Object.keys(Shop_Items).forEach(key=>{
+		const item=Shop_Items[key];
+		let btn=document.createElement("button");
+		btn.id=key;
+		let img=document.createElement("img");
+		img.src=item.Img;
+		btn.appendChild(img);
+		let title=document.createElement("p");
+		title.id=`${key}_pTag_1234`
+		title.textContent=`${item.Text}:${(item.Default*item.Money).toFixed(0)}ダイヤ
+		1ダイヤ毎に手に入るダイヤを${(item.Ck*Ck_Plus).toFixed(1)}追加する
+		1秒毎に手に入るダイヤを${(item.S*S_Plus).toFixed(1)}追加する`;
+		btn.appendChild(title);
 		if (Main >= (item.Default * item.Money))
 		{
 			btn.style.backgroundColor = "#ccc";
@@ -274,89 +74,78 @@ function Shop_Text()
 		else {
 			btn.style.backgroundColor = '#334';//なんでや！阪神関係ないやろ
 		}
-		// クリックイベントを設定
-		btn.onclick = function() {
-			item.Money = Shop(item.Money, item.Default, item.Ck, item.S);
-
-			// 購入後に表示を更新
-			Shop_Text();
-
-			TextLoad();
-		};
-
-		// ShopBoxにボタンを追加
+		btn.addEventListener("click",()=>{
+			Shop(key)
+			Load_Text();
+		});
 		ShopBox.appendChild(btn);
-
 	});
 }
-function Load()
+function Shop_Text()
 {
-	if (Main_Save !== null)
-	{
-		Main = Number(Main_Save);
-	}
-	if (Ck_Save !== null && Ck_Save > 0)
-	{
-		Ck = Number(Ck_Save);
-	}
-	if (S_Save !== null && S_Save > 0)
-	{
-		S = Number(S_Save);
-	}
-	if(Main_Plus_Save !== null)
-	{
-		Main_Plus = Number(Main_Plus_Save)
-	}
-	if (Ck_Plus_Save !== null && Number(Ck_Plus_Save) > 0)
-	{
-		Ck_Plus = Number(Ck_Plus_Save);
-	}
-	if (S_Plus_Save !== null && Number(S_Plus_Save) > 0)
-	{
-		S_Plus = Number(S_Plus_Save);
-	}
-	if(tense_save !== null)
-	{
-		tense = Number(tense_save);
-	}
-	if($Ck_Save !== null)
-	{
-		$Ck = Number($Ck_Save);
-	}
-	if($S_Save !== null)
-	{
-		$S = Number($S_Save);
-	}
-}
-Load();
-TextLoad();
-Shop_Text();
-var url = location.search;
-if(url=="?a=a")
-{
-			document.getElementById('Shop_Ok_audio').currentTime=0; //連続クリックに対応
-		document.getElementById('Shop_Ok_audio').play();
-}
-function I_am_a_programmer()
-{
-	Main = Main + 99999999;
-	Ck = Ck + 99999999;
-	S = S + 99999999;
-}
-function Tensei()
-{
-	if(Main >= 100000)
-	{
-		var i = confirm("本当に転生しますか\n"+ (Math.floor(Main/100000) + "転生ポイント手に入ります"));
-		if (i)
+	Object.keys(Shop_Items).forEach(key=>{
+		const btn=document.getElementById(key);
+		const item=Shop_Items[key];
+		document.getElementById(`${key}_pTag_1234`).textContent=`${item.Text}:${(item.Default*item.Money).toFixed(0)}ダイヤ
+		1ダイヤ毎に手に入るダイヤを${(item.Ck*Ck_Plus).toFixed(1)}追加する
+		1秒毎に手に入るダイヤを${(item.S*S_Plus).toFixed(1)}追加する`;
+		if (Main >= (item.Default * item.Money))
 		{
-			tense = tense + (Math.floor(Main/100000));
-			dels();
-			Save();
-			window.location.href = 'tensei.html';
+			btn.style.backgroundColor = "#ccc";
 		}
-	}
-	else{
-		alert("まだ使えません\nあなたのような100000ダイヤ以下の人には\n使いこなせないでしょう")
-	}
+		else {
+			btn.style.backgroundColor = '#334';//なんでや！阪神関係ないやろ
+		}
+	});
 }
+function Load_Text()
+{
+	html_id_MainP.textContent=`${Main.toFixed(1)}ダイヤ
+	${Ck.toFixed(1)}ダイヤ/クリック
+	${S.toFixed(1)}ダイヤ/秒`;
+	Shop_Text();
+}
+html_id_MainButton.addEventListener("click",()=>{
+	Main+=Ck+$Ck;
+	Load_Text();
+	document.getElementById('MainA_audio').currentTime = 0; //連続クリックに対応
+	document.getElementById('MainA_audio').play();
+});
+Shop_Button();
+Load_Text();
+document.getElementById("Setting_Del").addEventListener("click",()=>{
+	document.getElementById('Setting_Del_01_Audio').currentTime = 0; //連続クリックに対応
+	document.getElementById('Setting_Del_01_Audio').play();
+	allfile.dialog_event("削除しますか?",()=>{
+		allfile.del();
+	}
+)});
+document.getElementById("setting_save").addEventListener("click",()=>{
+	save();
+	document.getElementById('Shop_Ok_audio').currentTime = 0; //連続クリックに対応
+	document.getElementById('Shop_Ok_audio').play();
+});
+document.getElementById("setting_jsonup").addEventListener("click",()=>{
+	save();
+	allfile.jsonup();
+});
+document.getElementById("file_load").addEventListener("change",(event)=>{
+	allfile.dialog_event("本当に読み込みしますか<br>する場合は現在のデータが全てなくなります<br>また、外部から取得したJSONの場合は注意事項を理解した上で読み込むか判断して下さい",
+	()=>{
+		allfile.jsondown(event)
+	});
+});
+document.getElementById("tensei").addEventListener("click",()=>{
+	if(Main<100000)
+	{
+		allfile.dialog("貴方は転生できません。\n転生するためにはダイヤが必要です")
+	}
+	else
+	{
+		allfile.dialog_event(`本当に転生しますか？\n転生する場合${Math.floor(Main/100000)}転生ポイントが手に入ります`,()=>{
+			localStorage.setItem("tense",tense+Math.floor(Main/100000));
+			allfile.del_tensei();
+			window.location.href="tensei.html";
+		});
+	}
+});

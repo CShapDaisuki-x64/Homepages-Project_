@@ -77,8 +77,7 @@
 					if(item.topic?.VoiceBig)
 					{
 						btn.innerHTML+=`
-						<div class="info info_exp">
-						<div class="info_head"></div>
+						<div class="info_exp">
 							騒音
 						</div>
 						`;
@@ -86,8 +85,7 @@
 					if(item.topic?.remake)
 					{
 						btn.innerHTML+=`
-						<div class="info info_info">
-						<div class="info_head"></div>
+						<div class="info_info">
 							リメイク<br>
 							<button onclick="window.location.href='#${item.topic.remake}'">
 								元動画に飛ぶ
@@ -98,18 +96,21 @@
 					if(item.topic?.all)
 					{
 						let all_tmp=document.createElement("div");
-						all_tmp.className="info info_info";
-						all_tmp.innerHTML="<div class='info_head'></div>総集編"
-							console.log(item.topic.all.length);
+						all_tmp.className="info_info";
+						all_tmp.innerHTML="総集編";
+						all_tmp_taf=document.createElement("ul");
+						console.log(item.topic.all.length);
 						for(let i=0;i<item.topic.all.length;i++)
 						{
 							console.log(i)
+							let all_tmp_tod=document.createElement("li");
 							let all_tmp_tow=document.createElement("a");
 							all_tmp_tow.innerText+=item.topic.all[i];
 							all_tmp_tow.href=`#${item.topic.all[i]}`;
-							all_tmp.appendChild(document.createElement("br"));
-							all_tmp.appendChild(all_tmp_tow);
+							all_tmp_tod.appendChild(all_tmp_tow);
+							all_tmp_taf.appendChild(all_tmp_tod);
 						}
+						all_tmp.appendChild(all_tmp_taf);
 						btn.appendChild(all_tmp);
 					}
 					if(item.nicovideo)

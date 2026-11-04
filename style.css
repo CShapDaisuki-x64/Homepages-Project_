@@ -64,10 +64,84 @@
 	overflow-wrap: break-word;
 	scrollbar-width: thin;
 }
+*,*::after,*::before{
+	&::selection{
+		background-color:hsl(from var(--haf_bck_color) calc(h + 180) s l);
+	}
+}
 html {
 	height: 100%;
 }
 body{
+	.info_ok,.info_exp,.info_info,.info_vex{
+		margin-top: 10px;
+		margin-bottom: 10px;
+		margin: 5px;
+		min-height: 3em;
+		.info_head{
+			&::before{
+				margin: 2px;
+				content: "　";
+				height: 1.2em;
+				width: 1.2em;
+				display:inline-block;
+				background-color: currentColor;
+				mask-position:center;
+				mask-repeat: no-repeat;
+				mask-size: contain;
+			}
+		}
+		border-radius: 5px;
+		border: 3px solid;
+		&.info_ok{
+			.info_head{
+				background-color: var(--info_ok);
+				&::before{
+					mask-image: url(/img/ok.svg);
+				}
+				&::after{
+					content: "OK";
+				}
+			}
+			border-color: var(--info_ok);
+		}
+		&.info_exp{
+			.info_head{
+				background-color: var(--info_exp);
+				&::before{
+					mask-image: url(/img/exp.svg);
+				}
+				&::after{
+					content: "注意";
+				}
+			}
+			border-color: var(--info_exp);
+		}
+		&.info_info{
+			.info_head{
+				background-color: var(--info_info);
+				&::before{
+					mask-image: url(/img/info.svg);
+				}
+				&::after{
+					content: "情報";
+				}
+			}
+			border-color: var(--info_info);
+		}
+		&.info_vex{
+			.info_head{
+				background-color: var(--info_vex);
+				&::before{
+					mask-image: url(/img/vex.svg);
+				}
+				&::after{
+					content: "警告";
+				}
+			}
+			border-color: var(--info_vex);
+		}
+	}
 	tab-size: 2em;
 	a[target="_blank"]::after{
 		content: "　";
@@ -240,7 +314,7 @@ body{
 	margin: 0px;
 	color: var(--acs_color);
 	nav{
-		transition: all 300ms 0s ease;
+		transition: width 300ms 0s ease;
 		a{
 			transform: scale(1);
 			display:inline-block;
@@ -416,92 +490,6 @@ body{
 		--pagefind-ui-border: var(--bck_color);
 		--pagefind-ui-tag: var(--bck_color);
 		padding: 8px;
-		.info{
-			margin-top: 10px;
-			margin-bottom: 10px;
-			margin: 5px;
-			min-height: 3em;
-			&.info_ok{
-				.info_head{
-					background-color: var(--info_ok);
-					&::before{
-						margin: 2px;
-						content: "　";
-						width: 1.2em;
-						height: 1.2em;
-						display:inline-block;
-						background-color: currentColor;
-						mask: url(/img/ok.svg) no-repeat center;
-						mask-size: contain;
-					}
-					&::after{
-						content: "OK";
-					}
-				}
-				border: solid var(--info_ok) 3px;
-				border-radius: 5px;
-			}
-			&.info_exp{
-				.info_head{
-					background-color: var(--info_exp);
-					&::before{
-						margin: 2px;
-						content: "　";
-						width: 1.2em;
-						height: 1.2em;
-						display:inline-block;
-						background-color: currentColor;
-						mask: url(/img/exp.svg) no-repeat center;
-						mask-size: contain;
-					}
-					&::after{
-						content: "注意";
-					}
-				}
-				border: solid var(--info_exp) 3px;
-				border-radius: 5px;
-			}
-			&.info_info{
-				.info_head{
-					background-color: var(--info_info);
-					&::before{
-						margin: 2px;
-						content: "　";
-						width: 1.2em;
-						height: 1.2em;
-						display:inline-block;
-						background-color: currentColor;
-						mask: url(/img/info.svg) no-repeat center;
-						mask-size: contain;
-					}
-					&::after{
-						content: "情報";
-					}
-				}
-				border: solid var(--info_info) 3px;
-				border-radius: 5px;
-			}
-			&.info_vex{
-				.info_head{
-					background-color: var(--info_vex);
-					&::before{
-						margin: 2px;
-						content: "　";
-						width: 1.2em;
-						height: 1.2em;
-						display:inline-block;
-						background-color: currentColor;
-						mask: url(/img/vex.svg) no-repeat center;
-						mask-size: contain;
-					}
-					&::after{
-						content: "警告";
-					}
-				}
-				border: solid var(--info_vex) 3px;
-				border-radius: 5px;
-			}
-		}
 		.album_a,.album_b{
 			margin-top: 10px;
 			margin-bottom: 10px;

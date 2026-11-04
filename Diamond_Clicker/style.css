@@ -81,34 +81,150 @@ header details{
 	/* スマホの狭い画面でテキストを折り返す */
 	word-break: break-all;
 }
-header{
-	height: auto;
-	background-color: rgba(0, 0, 0, 0.5);
-	/* スマホでは縦に並べる */
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	margin: 0px;
-	padding: 10px;
-}
-header *{
-	color: #eef;
-}
-header a{
-	color: #88f;
-}
-header button{
-	color: #225;
-}
-main {
-	min-height: 100svh;
-	display: flex;
-	flex-direction: column;
-	align-items: center;
-	text-align: left;
-	padding: 10px 0;
-}
 img{
 	user-select: none;
 	-webkit-user-drag: none;
+}
+body{
+	#MainButton,#MainButton img{
+		cursor:pointer;
+	}
+	a{
+		transition: all 150ms 0s ease;
+		color:#29d;
+		text-decoration: none;
+		display:inline-block;
+		transform: scale(1);
+		&:visited{
+			color:#c6e;
+		}
+		&:hover{
+			transform: scale(1.03);
+			color: #1cd;
+			&:visited{
+				color: #e9e;
+			}
+		}
+	}
+	header{
+		background-color: #335b;
+		padding: 5px;
+		p,h3,h4,details{
+			color: #eee;
+		}
+		position: fixed;
+		z-index: 1000;
+		height: 30px;
+		width: 100svw;
+		top: 0;
+		padding-top:0px;
+		details{
+			margin: 0px;
+		}
+		&:has(details[open]){
+			height: 100svh;
+		}
+	}
+	main{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		text-align: left;
+		padding: 10px 0;
+		position: fixed;
+		height: calc(100svh - 30px);
+		width: 100svw;
+		bottom: 0;
+		left: 0;
+		#MainButton{
+			transition: all 150ms 0s ease;
+			background-color: #0000;
+			border: 0px;
+			&:hover{
+				transform: scale(1.05);
+			}
+			&:active{
+				transform: scale(1);
+			}
+		}
+		#MainP{
+			white-space: pre-line;
+		}
+		.ShopBox{
+			button{
+				p{
+					 white-space: pre-line;
+				}
+			}
+		}
+	}
+
+	&:has(.alset[open]){
+		&::after{
+			position: fixed;
+			top:0;
+			left:0;
+			content:"";
+			background-color: #012a;
+			width: 100svw;
+			height: 100svh;
+			z-index: 5000;
+		}
+		&:not(dialog){
+			user-select: none;
+			pointer-events:none;
+		}
+	}
+	.alset{
+		white-space: pre-wrap;
+		background: linear-gradient(#0008,#0008),url("img/back.webp");
+		background-color: #1a1a1a;
+		color:#fff;
+		font-size: 18px;
+		position: fixed;
+		top:50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		z-index: 5500;
+		display: flex;
+		flex-direction: column;
+		width: 50svw;
+		height: 50svh;
+		background-color:#fff;
+		border-radius: 5px;
+		border: 5px solid #bbb;
+		padding: 5px;
+		user-select: all;
+		.onset{
+			margin: 4px;
+			button{
+				font-size: 32px;
+				margin:5px;
+			}
+		}
+		.inset{
+			flex:1;
+			button{
+				margin-bottom: 0px;
+			}
+			*{
+				pointer-events: all;
+				display: revert;
+			}
+		}
+		.ouset{
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			width: 30px;
+			height: 30px;
+			img{
+				width: 15px;
+				height: 15px;
+			}
+		}
+		*{
+			pointer-events: all;
+		}
+	}
 }
