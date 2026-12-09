@@ -12,7 +12,7 @@
 	</a>
 </div>
 <div style="display:flex;">
-<img style="width:50px;height:50px" src="img/PAGEPATH.avif">
+<img style="width:50px;height:50px" src="img/PAGEPATH.avif" class="svg_nocolor">
 <h2>
 	PAGENAME
 </h2>

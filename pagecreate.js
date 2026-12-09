@@ -54,7 +54,6 @@ for(const $filename of files)
 		<title>趣味プログラマー人間-${title}</title>
 		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
 		<script defer type="module"	src="/script.js" ></script>
-
 		<meta name="google-site-verification" content="2fzWMwnm6Ni3SjJIUfw2ibt1j-UMgQ5rXe8K-PoUBSU" />`;
 		let header=`
 			${header_site.replaceAll("PAGEPATH",rename).replaceAll("PAGENAME",title)}
@@ -82,7 +81,7 @@ for(const $filename of files)
 		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
 		<script defer type="module"	src="/tool/script.js" ></script>`;
 		header=`
-			${header_tool.replaceAll("FILEPATH",rename).replaceAll("PAGENAME",title)}
+			${header_tool.replaceAll("PAGEPATH",rename).replaceAll("PAGENAME",title)}
 			<div class="pankuzu">
 				<a href="/index.html">
 					趣味プログラマー人間
@@ -114,7 +113,7 @@ for(const $filename of files)
 		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
 		<script defer type="module"	src="/games/script.js" ></script>`;
 		header=`
-			${header_games.replaceAll("FILEPATH",rename).replaceAll("PAGENAME",title)}
+			${header_games.replaceAll("PAGEPATH",rename).replaceAll("PAGENAME",title)}
 			<div class="pankuzu">
 				<a href="/index.html">
 					趣味プログラマー人間

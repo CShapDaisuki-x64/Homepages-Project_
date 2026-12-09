@@ -118,7 +118,7 @@ body{
 		width: 100svw;
 		top: 0;
 		padding-top:0px;
-		overflow: scroll;
+		overflow:auto;
 		details{
 			margin: 0px;
 		}
