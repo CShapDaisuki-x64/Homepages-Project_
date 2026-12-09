@@ -14,3 +14,4 @@
 /new_profile /index.html 301
 /new_profile/ /index.html 301
 /Diamond_Clicker_Web_Beta/:slug /Diamond_Clicker/:slug 301
+/license 410
