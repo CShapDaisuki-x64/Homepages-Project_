@@ -1,0 +1,202 @@
+<my-title>三択クイズ</my-title>
+		<audio id="Shop_Ok_audio">
+			<source src="./no_view/qaok" type="audio/mp3">
+		</audio>
+		<audio id="Shop_No_audio">
+			<source src="./no_view/qang" type="audio/mp3">
+		</audio>
+		<audio id="qa">
+			<source src="./no_view/qa" type="audio/mp3">
+		</audio>
+			<div>
+				<h3 id="title">　</h3>
+				<div id="buttons" class="osusume">
+					<button id="no1" style="width: 25%;height: 100px;">　</button>
+					<button id="no2" style="width: 25%;height: 100px;">　</button>
+					<button id="no3" style="width: 25%;height: 100px;">　</button>
+				</div>
+				<p id="massege">
+
+				</p>
+				<details id="hint">
+					<summary>
+						ヒント
+					</summary>
+				</details>
+				<button id="next" style="width: 99%;"onclick="randomset()">
+					次へ
+				</button>
+			</div>
+			<p id="points"></p>
+			<p>
+				このクイズに記載されている団体、個人は運営主と関係ありません。<br>
+			</p>
+			<br><button class="pr_box"></button>
+		</main>
+		<footer><div id="footer_div" ></div></footer>
+		<script >
+			const randomlist=[
+				[
+					"元素周期表第一周期第一族の元素はなに？",
+					[
+						"Li",
+						"Au",
+						"H"
+					],
+					"酸性雨の主成分であり、甚大な火傷や素材の腐食、地形の侵食等を引き起こすが、その一方工業用の溶媒や発泡スチロールの製造、防火剤、動物実験など幅広く用いられるdihydrogen monoxideの構成元素の一つ",
+					3
+				],
+				[
+					"LLMとは何の事？",
+					[
+						"Local Language Mode",
+						"Large Language Model",
+						"Large List Model"
+					],
+					"日本語では大規模言語モデルだよ",
+					2
+				],
+				[
+					"東京スカイツリーの高さは？",
+					[
+						"634m",
+						"630m",
+						"333m"
+					],
+					"昔、武蔵国という国があったらしい",
+					1
+				],
+				[
+					"浜松市にはいくつ行政区がある？(2026/09/17時点)",
+					[
+						"23つ",
+						"7つ",
+						"3つ"
+					],
+					"最近再編したよ",
+					3
+				],
+				[
+					"HTMLの標準化団体は？",
+					[
+						"WHATWG",
+						"W3C",
+						"JIS"
+					],
+					"最近変わったよ",
+					1
+				],
+				[
+					"1+1=",
+					[
+						"2",
+						"田",
+						"11"
+					],
+					"電卓を使おう",
+					1
+				],
+				[
+					"ニホニウムはどこの国でできた？",
+					[
+						"南極",
+						"アルジェリア民主人民共和国",
+						"日本国"
+					],
+					"名前",
+					3
+				]
+			];
+			let points = 0;
+			let points_local=localStorage.getItem("games_points");
+			const html_points=document.getElementById("points");
+			const html_id_next=document.getElementById("next");
+			const html_id_title=document.getElementById("title");
+			const html_id_no1=document.getElementById("no1");
+			const html_id_no2=document.getElementById("no2");
+			const html_id_no3=document.getElementById("no3");
+			const html_id_hint=document.getElementById("hint");
+			const html_id_message=document.getElementById("massege");
+			const html_id_buttons=document.getElementById("buttons");
+			let tmp;
+			if(points_local!==null)
+			{
+				points=Number(points_local);
+			}
+			function randomset()
+			{
+				html_id_buttons.style="";
+				tmp=(Math.floor(Math.random()*randomlist.length));
+				html_id_title.innerText=randomlist[tmp][0];
+				html_id_no1.innerText=randomlist[tmp][1][0];
+				html_id_no2.innerText=randomlist[tmp][1][1];
+				html_id_no3.innerText=randomlist[tmp][1][2];
+				html_id_hint.innerHTML=`<summary>ヒント</summary>${randomlist[tmp][2]}`;
+				if(randomlist[tmp][3]==1)
+				{
+					console.log("1");
+					html_id_no1.onclick=ok;
+					html_id_no2.onclick=fake;
+					html_id_no3.onclick=fake;
+				}
+				else if(randomlist[tmp][3]==2)
+				{
+					console.log("2");
+					html_id_no1.onclick=fake;
+					html_id_no2.onclick=ok;
+					html_id_no3.onclick=fake;
+				}
+				else if(randomlist[tmp][3]==3)
+				{
+					console.log("3");
+					html_id_no1.onclick=fake;
+					html_id_no2.onclick=fake;
+					html_id_no3.onclick=ok;
+				}
+				tsugi(true);
+				html_id_hint.open=false;
+				html_id_message.innerText="　";
+				document.getElementById('qa').currentTime = 0;
+				document.getElementById('qa').play();
+			}
+			function ok()
+			{
+				points=points+10;
+				localStorage.setItem("games_points",points);
+				html_points.innerText = (points+"ポイント");
+				html_id_message.innerText="正解です。";
+				tsugi(false);
+				html_id_buttons.style="filter:brightness(50%);pointer-events:none;";
+				document.getElementById('Shop_Ok_audio').currentTime = 0;
+				document.getElementById('Shop_Ok_audio').play();
+			}
+			function fake()
+			{
+				if(points>=10)
+				{
+					points=points-10;
+				}
+				else
+				{
+					points=0;
+				}
+				localStorage.setItem("games_points",points);
+				html_id_message.innerText="不正解です。";
+				document.getElementById('Shop_No_audio').currentTime = 0;
+				document.getElementById('Shop_No_audio').play();
+				html_points.innerText = (points+"ポイント");
+			}
+			function tsugi(on)
+			{
+				if(on==true)
+				{
+					html_id_next.style="width: 99%;filter:brightness(50%);pointer-events:none;"
+				}
+				else
+				{
+					html_id_next.style="width:99%;"
+				}
+			}
+		</script>
+	</body>
+</html>

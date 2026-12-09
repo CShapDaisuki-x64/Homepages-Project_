@@ -4,11 +4,12 @@
 	"description": "",
 	"main": "allfile.js",
 	"scripts": {
+		"build:tort":"node pagecreate.js",
 		"build:one": "node rss.js",
 		"build:two": "pagefind --site .",
 		"build:three": "node seartch.js",
 		"build:yon": "node videorss.js",
-		"build": "run-s build:one build:yon build:three build:two",
+		"build": "run-s build:tort build:one build:yon build:three build:two",
 		"test": "echo \"Error: no test specified\" && exit 1"
 	},
 	"repository": {
@@ -27,6 +28,7 @@
 		"pagefind": "^1.5.2"
 	},
 	"devDependencies": {
+		"chokidar": "^6.0.0",
 		"npm-run-all": "^4.1.5"
 	}
 }

@@ -27,14 +27,16 @@ function Load_View(items)
 		let cdn1 = key.match(/.{4}/g);
 		let cdn2 = cdn1[1].match(/.{2}/g);
 		let rcontent=`<p>${texthtml(item.content)}</p>`;
-		if(item.link_type=="inlink"||item.link_type=="outlink")
+		console.log(item.link_type);
+console.log(item.link);
+		if(item.link_type=="insite"||item.link_type=="outsite")
 		{
 			let linka="";
-			if(item.link_type=="inlink")
+			if(item.link_type=="insite")
 			{
-				linka=texthtml(`https://syumi-programmer-ningen.pages.dev/oshirase.html#${item.link}`);
+				linka=texthtml(`https://syumi-programmer-ningen.pages.dev/${item.link}`);
 			}
-			else if(item.link_type=="outlink")
+			else if(item.link_type=="outsite")
 			{
 				linka=texthtml(`${item.link}`);
 			}

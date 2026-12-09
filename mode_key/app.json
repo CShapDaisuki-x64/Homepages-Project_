@@ -32,18 +32,18 @@
 	"Diamond_Clicker":{
 		"name":"Diamond_Clicker",
 		"img":"/Diamond_Clicker/img/daiya.webp",
-		"app":"/Diamond_Clicker/index.html",
+		"app":"/Diamond_Clicker/",
 		"desktop":true
 	},
 	"Games":{
 		"name":"ゲーム！！",
-		"img":"/games/img/game.avif",
+		"img":"/games/img/index.html.avif",
 		"app":"/games/index.html",
 		"desktop":false
 	},
 	"Tool":{
 		"name":"Tool",
-		"img":"/tool/img/tool.avif",
+		"img":"/tool/img/index.html.avif",
 		"app":"/tool/index.html",
 		"desktop":true
 	}

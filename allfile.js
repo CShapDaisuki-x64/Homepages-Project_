@@ -7,80 +7,8 @@ export function open_main()
 	{
 		info_info[i].innerHTML="<div class='info_head'></div>"+info_info[i].innerHTML;
 	}
-	if(document.querySelector("header")&&document.querySelector("footer"))
-	{
-	const roop=loot_path.split("/").filter(x => x !== ""&& x !== "index.html"&& x !== "index");
-	console.log(loot_path,roop,"|0");
-	console.log(loot_path,roop,"|4");
-	let pan=[[],[]];
-	for(let i=0;i<roop.length-1;i++)
-	{
-		console.log(roop[i],"|5");
-		switch(roop[i])
-		{
-			case "games":
-				pan[0][i]="Games"
-				break;
-			case "tool":
-				pan[0][i]="Tool"
-				break;
-			default:
-				pan[0][i]=roop[i];
-				break;
-		}
-		if(i==0)
-		{
-			pan[1][0]=roop[0];
-		}
-		else
-		{
-			pan[1][i]=String(pan[1][i-1]+"/"+roop[i]);
-		}
-	}
-	pan[0].push(document.getElementById("hedaer_div_two").querySelector("h2").innerText);
-	if(roop.length!==0)
-	{
-		if(pan[0].length==1)
-		{
-			pan[1].push(roop[roop.length - 1]);
-		}
-		else
-		{
-			pan[1].push(pan[1][pan[1].length - 1]+"/"+roop[roop.length -1])
-		}
-	}
-	console.log(pan[0].join("/")+"\n"+pan[1].join("/")+"|6");
-	let js_html_pan_main=document.createElement("div");
-	js_html_pan_main.className="pankuzu";
-	let jsa=document.createElement("a");
-	jsa.href="/index.html";
-	jsa.innerText="趣味プログラマー人間";
-	js_html_pan_main.appendChild(jsa);
-	if(roop.length!==0)
-	{
-		let js_html_pan_kugirip = document.createElement("span");
-		js_html_pan_kugirip.innerText = "/ ";
-		js_html_pan_main.appendChild(js_html_pan_kugirip);
-	}
-	for(let i=0;i<pan[1].length;i++)
-	{
-		let js_html_pan=document.createElement("a");
-		js_html_pan.id=i+"pankuzu";
-		js_html_pan.href="/"+pan[1][i];
-		js_html_pan.innerText=pan[0][i];
-		js_html_pan_main.appendChild(js_html_pan);
-		if(i < pan[1].length - 1)
-		{
-			let js_html_pan_kugiri = document.createElement("span");
-			js_html_pan_kugiri.innerText = "/ ";
-			js_html_pan_main.appendChild(js_html_pan_kugiri);
-		}
-	}
-	document.getElementsByTagName("header")[0].appendChild(js_html_pan_main);
-}
 	let before_scroll_x = 0;
 let before_scroll_y = 0;
-let fullscreen_target = null;
 	if(localStorage.getItem("Site_pr")!="false")
 	{
 		let URL="index.html";
@@ -93,7 +21,7 @@ let fullscreen_target = null;
 			if(0==js_randoms)
 			{
 				console.log("Diamond_Clicker")
-				url_img("Diamond_Clicker/index.html","pr_diamond.avif")
+				url_img("Diamond_Clicker/","pr_diamond.avif")
 			}
 			else if(1==js_randoms)
 			{
@@ -140,39 +68,6 @@ let fullscreen_target = null;
 			htm_pr.remove();
 		});
 	}
-
-	if(localStorage.getItem('Site_OK')?.length >= 1)
-	{
-		let bur = document.createElement('dialog');
-		bur.id = "bur";
-		bur.style = "bottom:0px;left:35px;right:0px;margin:0px;width:calc(100% - 35px);z-index:1005;";
-		bur.innerHTML = `
-			<iframe height="300px" src="/license.js.html">
-				<a href="license.html">iframe対応してない人はここ</a>
-			</iframe>
-			<button>OK</button>
-		`;
-		document.body.appendChild(bur);
-		bur.querySelector("button").onclick = () => {
-			localStorage.removeItem("Site_OK");
-			bur.close();
-			bur.remove();
-		};
-		bur.show();
-	}
-	const taskbar = document.querySelectorAll(".x_go");
-	if(taskbar.length)
-	{
-		taskbar.forEach((yoso)=>{
-		yoso.addEventListener("wheel", (event) => {
-			event.preventDefault();
-			yoso.scrollLeft += event.deltaY;
-		}, { passive: false });
-		});
-	}
-
-
-
 	const html_class_video=document.getElementsByClassName("video");
 	for (let i=0;i<html_class_video.length;i++)
 	{

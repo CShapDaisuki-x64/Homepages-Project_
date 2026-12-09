@@ -1,0 +1,125 @@
+		<nav>
+				<details>
+					<summary title="ページ一覧を開く">
+					</summary>
+
+<h4>ページ</h4>
+<ul title="ページ一覧">
+	<li>
+		<a	href="/index.html">
+			趣味プログラマー人間
+		</a>
+		<ul>
+			<li>
+				<a	href="/about.html">
+					概要
+				</a>
+			</li>
+			<li>
+				<a	href="/search.html">
+					検索
+				</a>
+			</li>
+			<li>
+				<a	href="/oshirase.html">
+					お知らせ
+				</a>
+			</li>
+			<li>
+				<a	href="/create.html">
+					作品
+				</a>
+			</li>
+				<li>
+				<a	href="/video.html">
+					動画ID検索
+				</a>
+			</li>
+			<li>
+				<a	href="/rss.html">
+					RSSfeed
+				</a>
+			</li>
+			<li>
+				<a	href="/fake_index.htm">
+					クソダサ
+				</a>
+			</li>
+			<li>
+				<a	href="/setting.html">
+					設定
+				</a>
+			</li>
+			<li>
+				<a	href="/toiawase.html">
+					問い合わせ
+				</a>
+			</li>
+		</ul>
+	</li>
+	<li>
+		<a	href="/Diamond_Clicker/">
+			Diamond_Clicker
+		</a>
+	</li>
+	<li>
+		<a	href="/mode_key/index.html">
+			mode keyOSもどき
+		</a>
+	</li>
+	<li>
+		<a	href="/games/index.html">
+			Games
+		</a>
+		<ul>
+			<li>
+				<a	href="/games/janken.html">
+					じゃんけん
+				</a>
+			</li>
+			<li>
+				<a href="/games/omikuji.html">
+					おみくじ
+				</a>
+			</li>
+			<li>
+				<a href="/games/qa.html">
+					3択クイズ
+				</a>
+			</li>
+		</ul>
+	</li>
+	<li>
+		<a href="/tool/index.html">
+			Tool
+		</a>
+		<ul>
+			<li>
+				<a	href="/tool/very_long_url_ja_jp_hello_hi_kawaii_very_long_url.html">
+					URL延長サービス
+				</a>
+			</li>
+			<li>
+				<a	href="/tool/henkan.html">
+					単位変換
+				</a>
+			</li>
+			<li>
+				<a	href="/tool/cpu.html">
+					スペック測定
+				</a>
+			</li>
+		</ul>
+	</li>
+</ul>
+
+				</details>
+				<div id="nav_share_div">
+				<button onclick="window.sharePage();"class="svg_nocolor"title="共有">
+	<img src="/img/share.svg" alt="シェア">
+</button>
+<button onclick="document.getElementsByClassName('sites')[0].scrollTo({top:0,left:0,behavior:'smooth'});">
+	⬆
+</button>
+				</div>
+		</nav>
