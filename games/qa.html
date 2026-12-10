@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ja">
+	<head id="head_div">
+<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+		<link rel="stylesheet" href="/style.css">
+
+		<meta name="description" content="面白いとゲームだと思うよ">
+		<title>趣味プログラマー人間-Games-三択クイズ</title>
+		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
+		<script defer type="module"	src="/games/script.js" ></script>
+	</head>
+	<body id="body">
+				<nav>
+				<details>
+					<summary title="ページ一覧を開く">
+					</summary>
+
+<h4>ページ</h4>
+<ul title="ページ一覧">
+	<li>
+		<a	href="/index.html">
+			趣味プログラマー人間
+		</a>
+		<ul>
+			<li>
+				<a	href="/about.html">
+					概要
+				</a>
+			</li>
+			<li>
+				<a	href="/search.html">
+					検索
+				</a>
+			</li>
+			<li>
+				<a	href="/oshirase.html">
+					お知らせ
+				</a>
+			</li>
+			<li>
+				<a	href="/create.html">
+					作品
+				</a>
+			</li>
+				<li>
+				<a	href="/video.html">
+					動画ID検索
+				</a>
+			</li>
+			<li>
+				<a	href="/rss.html">
+					RSSfeed
+				</a>
+			</li>
+			<li>
+				<a	href="/fake_index.htm">
+					クソダサ
+				</a>
+			</li>
+			<li>
+				<a	href="/setting.html">
+					設定
+				</a>
+			</li>
+			<li>
+				<a	href="/toiawase.html">
+					問い合わせ
+				</a>
+			</li>
+		</ul>
+	</li>
+	<li>
+		<a	href="/Diamond_Clicker/">
+			Diamond_Clicker
+		</a>
+	</li>
+	<li>
+		<a	href="/mode_key/index.html">
+			mode keyOSもどき
+		</a>
+	</li>
+	<li>
+		<a	href="/games/index.html">
+			Games
+		</a>
+		<ul>
+			<li>
+				<a	href="/games/janken.html">
+					じゃんけん
+				</a>
+			</li>
+			<li>
+				<a href="/games/omikuji.html">
+					おみくじ
+				</a>
+			</li>
+			<li>
+				<a href="/games/qa.html">
+					3択クイズ
+				</a>
+			</li>
+		</ul>
+	</li>
+	<li>
+		<a href="/tool/index.html">
+			Tool
+		</a>
+		<ul>
+			<li>
+				<a	href="/tool/very_long_url_ja_jp_hello_hi_kawaii_very_long_url.html">
+					URL延長サービス
+				</a>
+			</li>
+			<li>
+				<a	href="/tool/henkan.html">
+					単位変換
+				</a>
+			</li>
+			<li>
+				<a	href="/tool/cpu.html">
+					スペック測定
+				</a>
+			</li>
+		</ul>
+	</li>
+</ul>
+
+				</details>
+				<div id="nav_share_div">
+				<button onclick="window.sharePage();"class="svg_nocolor"title="共有">
+	<img src="/img/share.svg" alt="シェア">
+</button>
+<button onclick="document.getElementsByClassName('sites')[0].scrollTo({top:0,left:0,behavior:'smooth'});">
+	⬆
+</button>
+				</div>
+		</nav>
+		<div onclick="sites()" class="sites">
+		<header>
+		
+			<link rel="icon" href="/favicon.ico" sizes="any">
+<div style="display: flex;align-items: center;">
+	<a href="./index.html"
+		target="_top"
+		style="display: flex;">
+		<img src="/games/img/index.html.avif" class="svg_nocolor_no"width="60" height="60">
+		<h1>
+			Games
+		</h1>
+	</a>
+</div>
+<div style="display:flex;">
+<img style="width:50px;height:50px"class="svg_nocolor_no" src="img/qa.html.avif">
+<h2>
+	三択クイズ
+</h2>
+</div>
+			<div class="pankuzu">
+				<a href="/index.html">
+					趣味プログラマー人間
+				</a>
+				<span>
+					 /
+				</span>
+				<a href="/games/index.html">
+					Games
+				</a>
+				<span>
+					 /
+				</span>
+				<a href="/games/qa.html">
+					三択クイズ
+				</a>
+			</div>
+		</header>
+		<main>
+
+		<audio id="Shop_Ok_audio">
+			<source src="./no_view/qaok" type="audio/mp3">
+		</audio>
+		<audio id="Shop_No_audio">
+			<source src="./no_view/qang" type="audio/mp3">
+		</audio>
+		<audio id="qa">
+			<source src="./no_view/qa" type="audio/mp3">
+		</audio>
+			<div>
+				<h3 id="title">　</h3>
+				<div id="buttons" class="osusume">
+					<button id="no1" style="width: 25%;height: 100px;">　</button>
+					<button id="no2" style="width: 25%;height: 100px;">　</button>
+					<button id="no3" style="width: 25%;height: 100px;">　</button>
+				</div>
+				<p id="massege">
+
+				</p>
+				<details id="hint">
+					<summary>
+						ヒント
+					</summary>
+				</details>
+				<button id="next" style="width: 99%;"onclick="randomset()">
+					次へ
+				</button>
+			</div>
+			<p id="points"></p>
+			<p>
+				このクイズに記載されている団体、個人は運営主と関係ありません。<br>
+			</p>
+			<br><button class="pr_box"></button>
+		</main>
+		<footer><div id="footer_div" ></div></footer>
+		<script >
+			const randomlist=[
+				[
+					"元素周期表第一周期第一族の元素はなに？",
+					[
+						"Li",
+						"Au",
+						"H"
+					],
+					"酸性雨の主成分であり、甚大な火傷や素材の腐食、地形の侵食等を引き起こすが、その一方工業用の溶媒や発泡スチロールの製造、防火剤、動物実験など幅広く用いられるdihydrogen monoxideの構成元素の一つ",
+					3
+				],
+				[
+					"LLMとは何の事？",
+					[
+						"Local Language Mode",
+						"Large Language Model",
+						"Large List Model"
+					],
+					"日本語では大規模言語モデルだよ",
+					2
+				],
+				[
+					"東京スカイツリーの高さは？",
+					[
+						"634m",
+						"630m",
+						"333m"
+					],
+					"昔、武蔵国という国があったらしい",
+					1
+				],
+				[
+					"浜松市にはいくつ行政区がある？(2026/09/17時点)",
+					[
+						"23つ",
+						"7つ",
+						"3つ"
+					],
+					"最近再編したよ",
+					3
+				],
+				[
+					"HTMLの標準化団体は？",
+					[
+						"WHATWG",
+						"W3C",
+						"JIS"
+					],
+					"最近変わったよ",
+					1
+				],
+				[
+					"1+1=",
+					[
+						"2",
+						"田",
+						"11"
+					],
+					"電卓を使おう",
+					1
+				],
+				[
+					"ニホニウムはどこの国でできた？",
+					[
+						"南極",
+						"アルジェリア民主人民共和国",
+						"日本国"
+					],
+					"名前",
+					3
+				]
+			];
+			let points = 0;
+			let points_local=localStorage.getItem("games_points");
+			const html_points=document.getElementById("points");
+			const html_id_next=document.getElementById("next");
+			const html_id_title=document.getElementById("title");
+			const html_id_no1=document.getElementById("no1");
+			const html_id_no2=document.getElementById("no2");
+			const html_id_no3=document.getElementById("no3");
+			const html_id_hint=document.getElementById("hint");
+			const html_id_message=document.getElementById("massege");
+			const html_id_buttons=document.getElementById("buttons");
+			let tmp;
+			if(points_local!==null)
+			{
+				points=Number(points_local);
+			}
+			function randomset()
+			{
+				html_id_buttons.style="";
+				tmp=(Math.floor(Math.random()*randomlist.length));
+				html_id_title.innerText=randomlist[tmp][0];
+				html_id_no1.innerText=randomlist[tmp][1][0];
+				html_id_no2.innerText=randomlist[tmp][1][1];
+				html_id_no3.innerText=randomlist[tmp][1][2];
+				html_id_hint.innerHTML=`<summary>ヒント</summary>${randomlist[tmp][2]}`;
+				if(randomlist[tmp][3]==1)
+				{
+					console.log("1");
+					html_id_no1.onclick=ok;
+					html_id_no2.onclick=fake;
+					html_id_no3.onclick=fake;
+				}
+				else if(randomlist[tmp][3]==2)
+				{
+					console.log("2");
+					html_id_no1.onclick=fake;
+					html_id_no2.onclick=ok;
+					html_id_no3.onclick=fake;
+				}
+				else if(randomlist[tmp][3]==3)
+				{
+					console.log("3");
+					html_id_no1.onclick=fake;
+					html_id_no2.onclick=fake;
+					html_id_no3.onclick=ok;
+				}
+				tsugi(true);
+				html_id_hint.open=false;
+				html_id_message.innerText="　";
+				document.getElementById('qa').currentTime = 0;
+				document.getElementById('qa').play();
+			}
+			function ok()
+			{
+				points=points+10;
+				localStorage.setItem("games_points",points);
+				html_points.innerText = (points+"ポイント");
+				html_id_message.innerText="正解です。";
+				tsugi(false);
+				html_id_buttons.style="filter:brightness(50%);pointer-events:none;";
+				document.getElementById('Shop_Ok_audio').currentTime = 0;
+				document.getElementById('Shop_Ok_audio').play();
+			}
+			function fake()
+			{
+				if(points>=10)
+				{
+					points=points-10;
+				}
+				else
+				{
+					points=0;
+				}
+				localStorage.setItem("games_points",points);
+				html_id_message.innerText="不正解です。";
+				document.getElementById('Shop_No_audio').currentTime = 0;
+				document.getElementById('Shop_No_audio').play();
+				html_points.innerText = (points+"ポイント");
+			}
+			function tsugi(on)
+			{
+				if(on==true)
+				{
+					html_id_next.style="width: 99%;filter:brightness(50%);pointer-events:none;"
+				}
+				else
+				{
+					html_id_next.style="width:99%;"
+				}
+			}
+		</script>
+	</body>
+</html></main><footer>
+<div style="display: flex;justify-content: center;">
+	<a href="/index.html">
+		作成:趣味プログラマー人間
+	</a>
+</div>
+</footer>
+</div>
+</body>
+</html>

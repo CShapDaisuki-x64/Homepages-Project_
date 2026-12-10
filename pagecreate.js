@@ -155,7 +155,6 @@ ${footer}
 </body>
 </html>`
 ,"utf-8");
-fs.unlinkSync($filename);
 	}
 }
 function tagin(i,x)
