@@ -1,6 +1,6 @@
 node_modules/
 *.x.html
-# *.s.html
-#*.t.html
-#*.g.html
+*.s.html
+*.t.html
+*.g.html
 temp/
