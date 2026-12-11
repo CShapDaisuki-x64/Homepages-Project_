@@ -1,4 +1,4 @@
-const CACHE_NAME = "Diamond_Clicker-2.6.0";
+const CACHE_NAME = "Diamond_Clicker-2.6.2";
 const BASE = "/Diamond_Clicker/";
 
 const CORE_URLS = [
