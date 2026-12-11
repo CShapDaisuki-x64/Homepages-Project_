@@ -1,4 +1,10 @@
 {
+	"20261211":{
+		"title":"Webサイトを移行致します",
+		"content":"Cloudflare PagesからCloudflare workersへ変更します。\n移行に関わる事については添付のリンクからご確認下さい",
+		"link":"goto.html",
+		"link_type":"insite"
+	},
 	"20261104":{
 		"title":"複数のSNSを削除しました",
 		"content":"Fiicen、north、Zennのアカウントを削除しました。今後は他のSNSで投稿します"

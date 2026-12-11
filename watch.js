@@ -2,15 +2,19 @@ const chokidar = require("chokidar");
 const { exec } = require("child_process");
 
 const watcher = chokidar.watch(".", {
-    ignored: (filePath) => {
-        const normalized = filePath.replace(/\\/g, "/");
+ignored: (filePath) => {
+    const normalized = filePath.replace(/\\/g, "/");
 
-        return (
-            normalized.includes("/.git/") ||
-            normalized.includes("/node_modules/") ||
-            normalized.endsWith(".x.html")
-        );
-    },
+    return (
+        normalized.includes("/.git/") ||
+        normalized.includes("/node_modules/") ||
+        normalized.endsWith(".x.html") ||
+        (
+            normalized.endsWith(".html") &&
+            !/\.(s|t|g)\.html$/.test(normalized)
+        )
+    );
+},
     ignoreInitial: true,
     persistent: true,
     awaitWriteFinish: {
@@ -32,7 +36,7 @@ function runNode() {
     running = true;
     console.log("\nNode.jsを実行します");
 
-    exec("node pagecreatetes.js", (error, stdout, stderr) => {
+    exec("node pagecreate.js", (error, stdout, stderr) => {
         if (stdout) console.log(stdout);
         if (stderr) console.error(stderr);
 

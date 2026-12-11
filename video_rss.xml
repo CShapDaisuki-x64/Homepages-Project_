@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 	<feed xmlns="http://www.w3.org/2005/Atom">
-		<link href="https://syumi-programmer-ningen.pages.dev/video_rss.xml" rel="self" type="application/atom+xml"/>
+		<link href="https://a.1spn.workers.dev/video_rss.xml" rel="self" type="application/atom+xml"/>
 		<title>趣味プログラマー人間 動画</title>
-		<link href="https://syumi-programmer-ningen.pages.dev" rel="alternate" />
-		<id>https://syumi-programmer-ningen.pages.dev/video_rss.xml</id>
+		<link href="https://a.1spn.workers.dev" rel="alternate" />
+		<id>https://a.1spn.workers.dev/video_rss.xml</id>
 		<author>
 			<email>
 				syumi.programmer.ningen+toiawase@protonmail.com
@@ -12,255 +12,255 @@
 				趣味プログラマー人間
 			</name>
 		</author>
-		<updated>2026-12-10T12:29:37.901Z</updated>
+		<updated>2026-12-11T15:16:59.035Z</updated>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#24s</id>
+	<id>https://a.1spn.workers.dev/video.html#24s</id>
 	<title>【制作環境晒し祭】私の動画の作り方</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#24s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#24s" />
 	<content type="html">&lt;p&gt;ID:24s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46947722&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/ULJ_BuCDgT0&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-10-20T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#19s</id>
+	<id>https://a.1spn.workers.dev/video.html#19s</id>
 	<title>【改変】スクショは信頼ならない？！</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#19s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#19s" />
 	<content type="html">&lt;p&gt;ID:19s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46840886&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/UO9bnq-gb_Q&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-09-24T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#SR3s</id>
+	<id>https://a.1spn.workers.dev/video.html#SR3s</id>
 	<title>#shorts 【AI】AIの作ったゲームは面白いのか</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#SR3s" />
-	<content type="html">&lt;p&gt;ID:SR3s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46773773&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/9jw8Yk60lj0&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/video.html#15s&quot;&gt;元動画&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#SR3s" />
+	<content type="html">&lt;p&gt;ID:SR3s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46773773&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/9jw8Yk60lj0&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://a.1spn.workers.dev/video.html#15s&quot;&gt;元動画&lt;/a&gt;</content>
 	<published>2026-09-07T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#15s</id>
+	<id>https://a.1spn.workers.dev/video.html#15s</id>
 	<title>【AI】AIの作ったゲームは面白いのか</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#15s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#15s" />
 	<content type="html">&lt;p&gt;ID:15s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46767415&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/Y0cOHvUuTnw&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-09-06T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#12s</id>
+	<id>https://a.1spn.workers.dev/video.html#12s</id>
 	<title>【嘘CM投稿祭】Diamond_Clicker CM</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#12s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#12s" />
 	<content type="html">&lt;p&gt;ID:12s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46673551&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/aobJ1_CIyg0&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-08-15T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#9s</id>
+	<id>https://a.1spn.workers.dev/video.html#9s</id>
 	<title>自作ゲームを自分でバグらせるRTA！？【 #ずんだもん 】【 #春日部つむぎ 】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#9s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#9s" />
 	<content type="html">&lt;p&gt;ID:9s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46575379&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/nfLiRULO2uY&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-07-21T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#S5s</id>
+	<id>https://a.1spn.workers.dev/video.html#S5s</id>
 	<title>【ずんだもん解説】世界の色んなライセンス解説|CC0 #shorts</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#S5s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#S5s" />
 	<content type="html">&lt;p&gt;ID:S5s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46520107&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/DZS95FAOG9Q&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-07-06T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#S4s</id>
+	<id>https://a.1spn.workers.dev/video.html#S4s</id>
 	<title>#shorts【プログラマーあるある？】HTMLをプログラミング言語と思う人</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#S4s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#S4s" />
 	<content type="html">&lt;p&gt;ID:S4s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46457108&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/1j1PoTBWauI&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-06-20T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#B4s</id>
+	<id>https://a.1spn.workers.dev/video.html#B4s</id>
 	<title>チャンネル登録高評価BB</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#B4s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#B4s" />
 	<content type="html">&lt;p&gt;ID:B4s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46434951&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/RBad7cQDEGM&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-06-14T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#B3s</id>
+	<id>https://a.1spn.workers.dev/video.html#B3s</id>
 	<title>フォロー催促BB</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#B3s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#B3s" />
 	<content type="html">&lt;p&gt;ID:B3s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46423374&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/kCXAGMa3p-E&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-06-11T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#B2s</id>
+	<id>https://a.1spn.workers.dev/video.html#B2s</id>
 	<title>いいねメッセージ付きいいね催促BB</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#B2s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#B2s" />
 	<content type="html">&lt;p&gt;ID:B2s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46419758&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/fZaDVAVLe54&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-06-10T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#S3s</id>
+	<id>https://a.1spn.workers.dev/video.html#S3s</id>
 	<title>【ずんだもん解説】世界の色んなライセンス解説|MITライセンス#shorts</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#S3s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#S3s" />
 	<content type="html">&lt;p&gt;ID:S3s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46395233&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/F4aI39JQCc8&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-06-04T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#8s</id>
+	<id>https://a.1spn.workers.dev/video.html#8s</id>
 	<title>【プログラミング】ブラウザだけで出来るプログラミング【初心者向け】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#8s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#8s" />
 	<content type="html">&lt;p&gt;ID:8s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46345587&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/hPYh-mCY1ig&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-05-23T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#7s</id>
+	<id>https://a.1spn.workers.dev/video.html#7s</id>
 	<title>【自己紹介祭】自作ゲームを実況する変態？</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#7s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#7s" />
 	<content type="html">&lt;p&gt;ID:7s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46292536&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/BjtolA9el7I&quot;&gt;YouTube&lt;/a&gt;&lt;p&gt;警告:騒音&lt;/p&gt;</content>
 	<published>2026-05-10T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#SR2s</id>
+	<id>https://a.1spn.workers.dev/video.html#SR2s</id>
 	<title>#shorts 【クッキークリッカー】世界的ゲームを実況！最後にはアレも購入！切り抜き</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#SR2s" />
-	<content type="html">&lt;p&gt;ID:SR2s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46277473&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/6jTWbnH8H6Y&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/video.html#G1s&quot;&gt;元動画&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#SR2s" />
+	<content type="html">&lt;p&gt;ID:SR2s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46277473&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/6jTWbnH8H6Y&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://a.1spn.workers.dev/video.html#G1s&quot;&gt;元動画&lt;/a&gt;</content>
 	<published>2026-05-06T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#G1s</id>
+	<id>https://a.1spn.workers.dev/video.html#G1s</id>
 	<title>【クッキークリッカー】世界的ゲームを実況！最後にはアレも購入！</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#G1s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#G1s" />
 	<content type="html">&lt;p&gt;ID:G1s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46268503&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/MChZ87z8vVA&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-05-04T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#SR1s</id>
+	<id>https://a.1spn.workers.dev/video.html#SR1s</id>
 	<title>【ショート】あのゲームの世界記録！Diamond_Clicker世界記録！【ずんだもん】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#SR1s" />
-	<content type="html">&lt;p&gt;ID:SR1s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46181370&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/QiwUsp9ZwJ0&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/video.html#5s&quot;&gt;元動画&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#SR1s" />
+	<content type="html">&lt;p&gt;ID:SR1s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/ss46181370&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/QiwUsp9ZwJ0&quot;&gt;YouTube&lt;/a&gt;情報:リメイク　&lt;a href=&quot;https://a.1spn.workers.dev/video.html#5s&quot;&gt;元動画&lt;/a&gt;</content>
 	<published>2026-04-16T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#6s</id>
+	<id>https://a.1spn.workers.dev/video.html#6s</id>
 	<title>【衝撃】【最新】超最高なUI、デザインなOSもどき一選【OSもどき】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#6s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#6s" />
 	<content type="html">&lt;p&gt;ID:6s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46130448&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/OJpIKedBCLI&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-04-04T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#A1s</id>
+	<id>https://a.1spn.workers.dev/video.html#A1s</id>
 	<title>【#まとめ動画】趣味プログラマー人間動画まとめその1</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#A1s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#A1s" />
 	<content type="html">&lt;p&gt;ID:A1s&lt;/p&gt;&lt;a href=&quot;https://nicovideo.jp/watch/sm46091413&quot;&gt;ニコニコ動画&lt;/a&gt;&lt;a href=&quot;https://youtu.be/PgSsc1IPtgY&quot;&gt;YouTube&lt;/a&gt;&lt;p&gt;警告:騒音&lt;/p&gt;&lt;p&gt;情報:総集編&lt;/p&gt;&lt;br&gt;&lt;ul&gt;&lt;li&gt;動画一覧&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#1s&apos;&gt;1s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#2s&apos;&gt;2s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#3s&apos;&gt;3s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#4s&apos;&gt;4s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#5s&apos;&gt;5s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#S1s&apos;&gt;S1s&lt;/a&gt;&lt;/li&gt;
-&lt;li&gt;&lt;a href=&apos;https://syumi-programmer-ningen.pages.dev/video.html#S2s&apos;&gt;S2s&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#1s&apos;&gt;1s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#2s&apos;&gt;2s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#3s&apos;&gt;3s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#4s&apos;&gt;4s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#5s&apos;&gt;5s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#S1s&apos;&gt;S1s&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&apos;https://a.1spn.workers.dev/video.html#S2s&apos;&gt;S2s&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
 	<published>2026-03-24T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#5s</id>
+	<id>https://a.1spn.workers.dev/video.html#5s</id>
 	<title>【#rta】【#マイナーゲーム】Diamond_Clicker全商品購入RTA 3:30.03【#世界記録】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#5s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#5s" />
 	<content type="html">&lt;p&gt;ID:5s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/RWuuD4jE0h4&quot;&gt;YouTube&lt;/a&gt;&lt;p&gt;警告:騒音&lt;/p&gt;</content>
 	<published>2026-03-21T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#S2s</id>
+	<id>https://a.1spn.workers.dev/video.html#S2s</id>
 	<title>【#メイキング】ゲームの素材のメイキング【#shorts 】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#S2s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#S2s" />
 	<content type="html">&lt;p&gt;ID:S2s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/Cou7BMeS4EY&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-14T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#B1s</id>
+	<id>https://a.1spn.workers.dev/video.html#B1s</id>
 	<title>【#フリー素材】無断転載風フリー動画</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#B1s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#B1s" />
 	<content type="html">&lt;p&gt;ID:B1s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/bg9ntYlPCaM&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-10T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#4s</id>
+	<id>https://a.1spn.workers.dev/video.html#4s</id>
 	<title>【アップデート】進化したゲームは昔より面白い【#自作ゲーム 】【#ずんだもん】【#春日部つむぎ】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#4s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#4s" />
 	<content type="html">&lt;p&gt;ID:4s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/lmKVHWISUWk&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-07T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#S1s</id>
+	<id>https://a.1spn.workers.dev/video.html#S1s</id>
 	<title>【#プログラミング あるある】最低最悪のコード【#ずんだもん】【#shorts 】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#S1s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#S1s" />
 	<content type="html">&lt;p&gt;ID:S1s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/wfyF4qrjp8Q&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-04T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#3s</id>
+	<id>https://a.1spn.workers.dev/video.html#3s</id>
 	<title>【ﾀﾞｲﾔﾓﾝﾄﾞｸﾘｯｶｰ】ﾀﾞｲﾔﾓﾝﾄﾞｸﾘｯｶｰでテクスチャはどう変える？【#ずんだもん 】【#春日部つむぎ】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#3s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#3s" />
 	<content type="html">&lt;p&gt;ID:3s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/earJQgESZxw&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-02T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#2s</id>
+	<id>https://a.1spn.workers.dev/video.html#2s</id>
 	<title>【#自作ゲーム 】質素なゲームって良いよね:)【#ずんだもん 】【#春日部つむぎ】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#2s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#2s" />
 	<content type="html">&lt;p&gt;ID:2s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/zsEfZwsbRGk&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-03-01T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#1s</id>
+	<id>https://a.1spn.workers.dev/video.html#1s</id>
 	<title>【#自作ゲーム】自作したゲームがOOすぎたwww【#ずんだもん】【#春日部つむぎ】</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#1s" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#1s" />
 	<content type="html">&lt;p&gt;ID:1s&lt;/p&gt;&lt;a href=&quot;https://youtu.be/sbEiZyuneyM&quot;&gt;YouTube&lt;/a&gt;</content>
 	<published>2026-02-25T23:59:59+09:00</published>
-	<updated>2026-12-10T12:29:37.901Z</updated>
+	<updated>2026-12-11T15:16:59.035Z</updated>
 </entry>
 </feed>

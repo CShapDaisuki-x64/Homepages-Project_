@@ -1,3 +1,3 @@
 
 # 趣味プログラマー人間のホームページ リポジトリ
-[こちらのサイトのリポジトリです](https://syumi-programmer-ningen.pages.dev "趣味プログラマー人間")
+[こちらのサイトのリポジトリです](https://a.1spn.workers.dev "趣味プログラマー人間")

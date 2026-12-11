@@ -2,10 +2,10 @@ const fs = require("fs");
 const day=new Date().toISOString()
 let rss = `<?xml version="1.0" encoding="UTF-8"?>
 	<feed xmlns="http://www.w3.org/2005/Atom">
-		<link href="https://syumi-programmer-ningen.pages.dev/video_rss.xml" rel="self" type="application/atom+xml"/>
+		<link href="https://a.1spn.workers.dev/video_rss.xml" rel="self" type="application/atom+xml"/>
 		<title>趣味プログラマー人間 動画</title>
-		<link href="https://syumi-programmer-ningen.pages.dev" rel="alternate" />
-		<id>https://syumi-programmer-ningen.pages.dev/video_rss.xml</id>
+		<link href="https://a.1spn.workers.dev" rel="alternate" />
+		<id>https://a.1spn.workers.dev/video_rss.xml</id>
 		<author>
 			<email>
 				syumi.programmer.ningen+toiawase@protonmail.com
@@ -43,7 +43,7 @@ function Load_View(items)
 		}
 		if(item.topic?.remake)
 		{
-			string+=`情報:リメイク　<a href="https:\u002F\u002Fsyumi-programmer-ningen.pages.dev/video.html#${texthtml(item.topic.remake)}">元動画</a>`;
+			string+=`情報:リメイク　<a href="https:\u002F\u002Fa.1spn.workers.dev/video.html#${texthtml(item.topic.remake)}">元動画</a>`;
 		}
 		if(item.topic?.all)
 		{
@@ -52,16 +52,16 @@ function Load_View(items)
 			for(let i=0;i<item.topic.all.length;i++)
 			{
 				console.log(i)
-				all_tmp+=`\n<li><a href='https://syumi-programmer-ningen.pages.dev/video.html#${texthtml(item.topic.all[i])}'>${texthtml(item.topic.all[i])}</a></li>`;
+				all_tmp+=`\n<li><a href='https://a.1spn.workers.dev/video.html#${texthtml(item.topic.all[i])}'>${texthtml(item.topic.all[i])}</a></li>`;
 			}
 			all_tmp+="</ul>"
 			string+=all_tmp;
 		}
 		let rss_in=`
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/video.html#${textxml(key)}</id>
+	<id>https://a.1spn.workers.dev/video.html#${textxml(key)}</id>
 	<title>${textxml(item.title)}</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/video.html#${textxml(key)}" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/video.html#${textxml(key)}" />
 	<content type="html">${textxml(string)}</content>
 	<published>${cdn1[0]}-${cdn2[0]}-${cdn2[1]}T23:59:59+09:00</published>
 	<updated>${day}</updated>

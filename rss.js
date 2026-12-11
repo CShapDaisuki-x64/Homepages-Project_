@@ -1,10 +1,10 @@
 const fs = require("fs");
 let rss = `<?xml version="1.0" encoding="UTF-8"?>
 	<feed xmlns="http://www.w3.org/2005/Atom">
-		<link href="https://syumi-programmer-ningen.pages.dev/now_rss.xml" rel="self" type="application/atom+xml"/>
+		<link href="https://a.1spn.workers.dev/now_rss.xml" rel="self" type="application/atom+xml"/>
 		<title>趣味プログラマー人間のホームページ</title>
-		<link href="https://syumi-programmer-ningen.pages.dev" rel="alternate" />
-		<id>https://syumi-programmer-ningen.pages.dev/now_rss.xml</id>
+		<link href="https://a.1spn.workers.dev" rel="alternate" />
+		<id>https://a.1spn.workers.dev/now_rss.xml</id>
 		<author>
 			<email>
 				syumi.programmer.ningen+toiawase@protonmail.com
@@ -34,7 +34,7 @@ console.log(item.link);
 			let linka="";
 			if(item.link_type=="insite")
 			{
-				linka=texthtml(`https://syumi-programmer-ningen.pages.dev/${item.link}`);
+				linka=texthtml(`https://a.1spn.workers.dev/${item.link}`);
 			}
 			else if(item.link_type=="outsite")
 			{
@@ -44,9 +44,9 @@ console.log(item.link);
 		}
 		let rss_in=`
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#${textxml(key)}</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#${textxml(key)}</id>
 	<title>${textxml(item.title)}</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#${textxml(key)}" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#${textxml(key)}" />
 	<content type="html">${textxml(rcontent)}</content>
 	<updated>${cdn1[0]}-${cdn2[0]}-${cdn2[1]}T23:59:59+09:00</updated>
 </entry>

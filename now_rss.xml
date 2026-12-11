@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 	<feed xmlns="http://www.w3.org/2005/Atom">
-		<link href="https://syumi-programmer-ningen.pages.dev/now_rss.xml" rel="self" type="application/atom+xml"/>
+		<link href="https://a.1spn.workers.dev/now_rss.xml" rel="self" type="application/atom+xml"/>
 		<title>趣味プログラマー人間のホームページ</title>
-		<link href="https://syumi-programmer-ningen.pages.dev" rel="alternate" />
-		<id>https://syumi-programmer-ningen.pages.dev/now_rss.xml</id>
+		<link href="https://a.1spn.workers.dev" rel="alternate" />
+		<id>https://a.1spn.workers.dev/now_rss.xml</id>
 		<author>
 			<email>
 				syumi.programmer.ningen+toiawase@protonmail.com
@@ -12,172 +12,180 @@
 				趣味プログラマー人間
 			</name>
 		</author>
-		<updated>2026-12-10T12:29:37.663Z</updated>
+		<updated>2026-12-11T15:16:58.793Z</updated>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20261104</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20261211</id>
+	<title>Webサイトを移行致します</title>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20261211" />
+	<content type="html">&lt;p&gt;Cloudflare PagesからCloudflare workersへ変更します。&lt;br&gt;移行に関わる事については添付のリンクからご確認下さい&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/goto.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<updated>2026-12-11T23:59:59+09:00</updated>
+</entry>
+
+<entry>
+	<id>https://a.1spn.workers.dev/oshirase.html#20261104</id>
 	<title>複数のSNSを削除しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20261104" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20261104" />
 	<content type="html">&lt;p&gt;Fiicen、north、Zennのアカウントを削除しました。今後は他のSNSで投稿します&lt;/p&gt;</content>
 	<updated>2026-11-04T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260917</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260917</id>
 	<title>利用規約を変更しました。</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260917" />
-	<content type="html">&lt;p&gt;サイトに関しては規約廃止、ソースコードについてはMITライセンスに変更しました。&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/license.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260917" />
+	<content type="html">&lt;p&gt;サイトに関しては規約廃止、ソースコードについてはMITライセンスに変更しました。&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/license.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-09-17T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260909</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260909</id>
 	<title>検索を変更しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260909" />
-	<content type="html">&lt;p&gt;GoogleCSEからpagefindに変更しました&lt;br&gt;これにより、Googleの依存を減らせました&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/search.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260909" />
+	<content type="html">&lt;p&gt;GoogleCSEからpagefindに変更しました&lt;br&gt;これにより、Googleの依存を減らせました&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/search.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-09-09T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260829</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260829</id>
 	<title>広告が出ます</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260829" />
-	<content type="html">&lt;p&gt;従来のAdringの広告に加え、自者コンテンツで循環する広告を追加します。&lt;br&gt;自者循環広告は設定から消すことができます。&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/setting.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260829" />
+	<content type="html">&lt;p&gt;従来のAdringの広告に加え、自者コンテンツで循環する広告を追加します。&lt;br&gt;自者循環広告は設定から消すことができます。&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/setting.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-08-29T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260827</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260827</id>
 	<title>RSSのパス変更のお願い</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260827" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260827" />
 	<content type="html">&lt;p&gt;新システムの導入に伴い、RSS(atom)のパスが変わります&lt;br&gt;変更をお願いします&lt;br&gt;このメッセージが見れている場合変更は不要です&lt;/p&gt;</content>
 	<updated>2026-08-27T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260802</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260802</id>
 	<title>大幅デザイン変更！</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260802" />
-	<content type="html">&lt;p&gt;ライトモードが見やすくなった&lt;br&gt;それ以外にも色々調整してるよ&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260802" />
+	<content type="html">&lt;p&gt;ライトモードが見やすくなった&lt;br&gt;それ以外にも色々調整してるよ&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-08-02T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260714</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260714</id>
 	<title>ページ移行(FC2→Cloudflare)</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260714" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260714" />
 	<content type="html">&lt;p&gt;また変えます&lt;br&gt;思い返すともう3回も変えてるのか…&lt;/p&gt;</content>
 	<updated>2026-07-14T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260703</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260703</id>
 	<title>動画検索をできるようにしました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260703" />
-	<content type="html">&lt;p&gt;動画をIDで検索できます&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/video.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260703" />
+	<content type="html">&lt;p&gt;動画をIDで検索できます&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/video.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-07-03T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260630</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260630</id>
 	<title>XのDMを閉鎖します</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260630" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260630" />
 	<content type="html">&lt;p&gt;(´・ω・｀)ｼｮﾎﾞｰﾝ&lt;br&gt;スパム多すぎてヤダ！&lt;br&gt;問い合わせメールも用意したしいいよね?…&lt;/p&gt;</content>
 	<updated>2026-06-30T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260615</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260615</id>
 	<title>問い合わせ用メールができました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260615" />
-	<content type="html">&lt;p&gt;問い合わせるにはここから&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/toiawase.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260615" />
+	<content type="html">&lt;p&gt;問い合わせるにはここから&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/toiawase.html&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-06-15T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260611</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260611</id>
 	<title>SNSを追加しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260611" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260611" />
 	<content type="html">&lt;p&gt;blueskyっていうSNSを追加しました&lt;br&gt;SNSが増えると嬉しい&lt;/p&gt;</content>
 	<updated>2026-06-11T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260607</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260607</id>
 	<title>ホームページを大幅リニューアルしました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260607" />
-	<content type="html">&lt;p&gt;見ての通り見た目をすごく変えました&lt;br&gt;ダークモードとかにも対応してます&lt;/p&gt;&lt;a href=&quot;https://syumi-programmer-ningen.pages.dev/&quot;&gt;リンクを開く&lt;/a&gt;</content>
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260607" />
+	<content type="html">&lt;p&gt;見ての通り見た目をすごく変えました&lt;br&gt;ダークモードとかにも対応してます&lt;/p&gt;&lt;a href=&quot;https://a.1spn.workers.dev/&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-06-07T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260406</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260406</id>
 	<title>Diamond_ClickerWeb版(β)を公開しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260406" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260406" />
 	<content type="html">&lt;p&gt;やってみてね&lt;/p&gt;&lt;a href=&quot;Diamond_Clicker/&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-04-06T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260401</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260401</id>
 	<title>Discordサーバー!</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260401" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260401" />
 	<content type="html">&lt;p&gt;Discordサーバーを作りました&lt;br&gt;参加してくださいorz&lt;/p&gt;</content>
 	<updated>2026-04-01T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260323</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260323</id>
 	<title>SNSを追加しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260323" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260323" />
 	<content type="html">&lt;p&gt;多いですね&lt;br&gt;全部フォローしてくださいorz&lt;br&gt;鳴いて喜びます&lt;/p&gt;</content>
 	<updated>2026-03-23T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260321</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260321</id>
 	<title>世界記録を取りました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260321" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260321" />
 	<content type="html">&lt;p&gt;簡単でした&lt;/p&gt;&lt;a href=&quot;https://youtu.be/RWuuD4jE0h4&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-03-21T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260320</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260320</id>
 	<title>Diamond_Clickerがバージョンアップ</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260320" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260320" />
 	<content type="html">&lt;p&gt;入れてくださいm(_ _)m&lt;/p&gt;&lt;a href=&quot;https://github.cosuki-x64/Diamond_Clicker/releasem/CShapDais&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>2026-03-20T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#20260317</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#20260317</id>
 	<title>RSSを導入しました</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#20260317" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#20260317" />
 	<content type="html">&lt;p&gt;やったー！&lt;br&gt;結構大変だった&lt;/p&gt;</content>
 	<updated>2026-03-17T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#19011215</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#19011215</id>
 	<title>test3</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#19011215" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#19011215" />
 	<content type="html">&lt;p&gt;test3配信です&lt;/p&gt;</content>
 	<updated>1901-12-15T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#19011214</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#19011214</id>
 	<title>test2</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#19011214" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#19011214" />
 	<content type="html">&lt;p&gt;test2配信です&lt;/p&gt;&lt;a href=&quot;Diamond_Clicker/&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>1901-12-14T23:59:59+09:00</updated>
 </entry>
 
 <entry>
-	<id>https://syumi-programmer-ningen.pages.dev/oshirase.html#19011213</id>
+	<id>https://a.1spn.workers.dev/oshirase.html#19011213</id>
 	<title>test1</title>
-	<link rel="alternate" href="https://syumi-programmer-ningen.pages.dev/oshirase.html#19011213" />
+	<link rel="alternate" href="https://a.1spn.workers.dev/oshirase.html#19011213" />
 	<content type="html">&lt;p&gt;test1配信です&lt;/p&gt;&lt;a href=&quot;https://example.co.jp&quot;&gt;リンクを開く&lt;/a&gt;</content>
 	<updated>1901-12-13T23:59:59+09:00</updated>
 </entry>

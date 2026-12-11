@@ -52,7 +52,7 @@ for(const $filename of files)
 		<link rel="stylesheet" href="/style.css">
 		<meta name="description" content="趣味プログラマー人間のホームページへ来てね">
 		<title>趣味プログラマー人間-${title}</title>
-		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
+		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://a.1spn.workers.dev/now_rss.xml">
 		<script defer type="module"	src="/script.js" ></script>
 		<meta name="google-site-verification" content="2fzWMwnm6Ni3SjJIUfw2ibt1j-UMgQ5rXe8K-PoUBSU" />`;
 		let header=`
@@ -78,7 +78,7 @@ for(const $filename of files)
 
 		<meta name="description" content="便利なToolがいっぱいだよ！！">
 		<title>趣味プログラマー人間-tool-${title}</title>
-		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
+		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://a.1spn.workers.dev/now_rss.xml">
 		<script defer type="module"	src="/tool/script.js" ></script>`;
 		header=`
 			${header_tool.replaceAll("PAGEPATH",rename.split("/")[1]).replaceAll("PAGENAME",title)}
@@ -110,7 +110,7 @@ for(const $filename of files)
 
 		<meta name="description" content="面白いとゲームだと思うよ">
 		<title>趣味プログラマー人間-Games-${title}</title>
-		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://syumi-programmer-ningen.pages.dev/now_rss.xml">
+		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://a.1spn.workers.dev/now_rss.xml">
 		<script defer type="module"	src="/games/script.js" ></script>`;
 		header=`
 			${header_games.replaceAll("PAGEPATH",rename.split("/")[1]).replaceAll("PAGENAME",title)}

@@ -4,7 +4,10 @@
 	"description": "",
 	"main": "allfile.js",
 	"scripts": {
-		"build:tort":"node pagecreate.js",
+		"build:tort": "node pagecreate.js",
+    "workers:dev": "wrangler dev",
+    "workers:deploy": "wrangler deploy",
+    "workers:build": "npm run build && wrangler deploy",
 		"build:one": "node rss.js",
 		"build:two": "pagefind --site .",
 		"build:three": "node seartch.js",
@@ -29,6 +32,7 @@
 	},
 	"devDependencies": {
 		"chokidar": "^6.0.0",
-		"npm-run-all": "^4.1.5"
+		"npm-run-all": "^4.1.5",
+		"wrangler": "^4.173.1"
 	}
 }

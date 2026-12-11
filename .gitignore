@@ -4,3 +4,4 @@ node_modules/
 *.t.html
 *.g.html
 temp/
+.wrangler/

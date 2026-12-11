@@ -1,0 +1,12 @@
+.git
+node_modules
+.DS_Store
+.env
+.env.*
+wrangler.toml
+package.json
+package-lock.json
+*.x.html
+*.s.html
+*.t.html
+*.g.html

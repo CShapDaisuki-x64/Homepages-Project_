@@ -380,7 +380,7 @@ export async function a(in_a)
 {
 	try
 	{
-		const count=await fetch("https://syumi-programmer-ningen.pages.dev/api/counter");
+		const count=await fetch("https://a.1spn.workers.dev/api/counter");
 		if(!count.ok)
 		{
 			throw new Error("HTTP ERROR"+count.status);
