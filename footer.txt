@@ -14,4 +14,3 @@
 <p>
 	VERSION
 </p>
-<meta name="robots" content="noindex, nofollow">
