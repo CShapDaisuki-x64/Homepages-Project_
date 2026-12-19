@@ -1,0 +1,1 @@
+npx esbuild *.ts --minify --target=es2022 --outdir=. --legal-comments=inline

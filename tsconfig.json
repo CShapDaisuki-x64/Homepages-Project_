@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "ESNext",
+    "strict": true,
+    "lib": [
+    	"esnext",
+      "DOM",
+   	  "DOM.Iterable"
+	  ]
+  }
+}

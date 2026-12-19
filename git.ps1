@@ -8,4 +8,3 @@ else{
 	git commit -m "$text`n$($Args[0])"
 }
 git push
-npx wrangler deploy
