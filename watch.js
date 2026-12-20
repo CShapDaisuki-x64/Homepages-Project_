@@ -36,7 +36,22 @@ function runNode() {
     running = true;
     console.log("\nNode.jsを実行します");
 
-    exec("node pagecreate.js", (error, stdout, stderr) => {
+    exec(".\\tscp.ps1", (error, stdout, stderr) => {
+        if (stdout) console.log(stdout);
+        if (stderr) console.error(stderr);
+
+        if (error) {
+            console.error("実行エラー:", error.message);
+        }
+
+        running = false;
+
+        if (pending) {
+            pending = false;
+            runNode();
+        }
+    });
+	  exec("node pagecreate.js", (error, stdout, stderr) => {
         if (stdout) console.log(stdout);
         if (stderr) console.error(stderr);
 
