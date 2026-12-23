@@ -85,6 +85,33 @@ html {
 	height: 100%;
 }
 body{
+	accent-color: var(--haf_bck_color);
+	a{
+		&[href^="mailto"]{
+			&::before{
+				content: "　";
+				display:inline-block;
+				height: 1em;
+				width: 1em;
+				background-color: currentColor;
+				mask: url(/img/mail.svg) no-repeat center;
+				mask-size: contain;
+			}
+		}
+		&[target="_blank"]{
+			&:not(.button){
+				&::after{
+					content: "　";
+					display:inline-block;
+					height: 1em;
+					width: 1em;
+					background-color: currentColor;
+					mask: url(/img/_brank.svg) no-repeat center;
+					mask-size: contain;
+				}
+			}
+		}
+	}
 	.info_ok,.info_exp,.info_info,.info_vex{
 		margin-top: 10px;
 		margin-bottom: 10px;
@@ -155,15 +182,6 @@ body{
 		}
 	}
 	tab-size: 2em;
-	a[target="_blank"]:not(.button)::after{
-		content: "　";
-		display:inline-block;
-		height: 1em;
-		width: 1em;
-		background-color: currentColor;
-		mask: url(/img/_brank.svg) no-repeat center;
-		mask-size: contain;
-	}
 	.textsize{
 		width: 1em;
 		height: 1em;
@@ -449,17 +467,14 @@ body{
 			display: inline-block;
 			text-align: center;
 		}
-		&:hover{
-			transform: scale(1.05);
-			cursor: pointer;
-			background-color: var(--btn_bck_in_color);
-			border: 2px solid var(--btn_bdr_in_color);
-			img{
-				filter: var(--btn_in_img_rod);
-			}
-		}
 		&::after{
 			display: none;
+		}
+	}
+	button{
+		&:hover{
+			transform: scale(1.03);
+			filter: brightness(1.5);
 		}
 	}
 	header{
@@ -587,10 +602,7 @@ body{
 			}
 			&:hover{
 				transform: scale(1.03);
-				color: var(--link_color_in);
-				&:visited{
-					color: var(--link_color_ace_in);
-				}
+				filter: brightness(1.5);
 			}
 		}
 		.video{
@@ -793,10 +805,16 @@ body{
 			border: solid;
 			padding: 0px;
 			max-width: 500px;
-		}
-		.index::before{
-			content: "目次";
-			font-size: 20px;
+			ul{
+				li{
+					list-style: none;
+					font-size: 1.2em;
+				}
+			}
+			&::before{
+				content: "目次";
+				font-size: 1.5em;
+			}
 		}
 		input,textarea,select{
 			background-color: var(--btn_bck_color);
@@ -859,11 +877,11 @@ body{
 	h4,h5,h6{
 		font-size: 1em;
 	}
-	font-size: 14px;
+	font-size: 15px;
 }
 @media screen and (max-width:750px) {
 	body{
-		font-size: 13px;
+		font-size: 14px;
 		&:has(nav) .sites{
 			width: calc(100svw - 25px);
 			margin-right: 0;

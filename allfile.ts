@@ -139,16 +139,15 @@ export async function sharePage():Promise<void>
 			</button>`);
 	}
 }
-export function my_copy(my_copy:string):void
+export async function my_copy(my_copy: string): Promise<void>
 {
-	 navigator.clipboard.writeText(my_copy).then(
-() => {
-			infodialog("ok","コピーができました");
-},
-() => {
-			infodialog("exp","コピーに失敗しました");
-},
-);
+	try {
+		await navigator.clipboard.writeText(my_copy);
+		infodialog("ok", "コピーができました");
+	} catch (error) {
+		console.error("Clipboard Error:", error);
+		infodialog("exp", "コピーに失敗しました");
+	}
 }
 export function infodialog(type:"exp" | "info" | "vex" | "ok",content:string):void
 {

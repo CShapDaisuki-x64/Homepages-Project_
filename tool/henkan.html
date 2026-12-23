@@ -188,6 +188,25 @@
 		</header>
 		<main>
 
+<div class="index">
+	<ul>
+		<li>
+			<a href="#long">
+				長さ
+			</a>
+		</li>
+		<li>
+			<a href="#g">
+				重さ
+			</a>
+		</li>
+		<li>
+			<a href="#g">
+				温度
+			</a>
+		</li>
+	</ul>
+</div>
 <p>
 				使用上、ある程度の誤差が出る可能性があります。信頼性が必要な場面では使用しないでください
 			</p>
@@ -306,6 +325,7 @@
 				コピー
 			</button><br>
 			<p id="g_out">　</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/decimal.js/10.4.2/decimal.min.js"></script>
 		<script>
 			const long_units = {
 				"mm": new Decimal("0.001"),
@@ -357,17 +377,18 @@
 				else
 				{
 					const value = new Decimal(document.getElementById(fitype).value);
-					document.getElementById(outype).innerText = from(document.getElementById(fiform).value,value,document.getElementById(fito).value);
+					document.getElementById(outype).innerText = from_(document.getElementById(fiform).value,value,document.getElementById(fito).value);
 				}
 			}
-			function from(type, value, totype)
+			function from_(type, value, totype)
 			{
 				const meter = value.mul(long_units[type]);
 				return meter.div(long_units[totype]).toFixed().toString() + totype;
 			}
-			function copy(wath)
+			function copy(id)
 			{
-				navigator.clipboard.writeText(document.getElementById(wath).innerText);
+				const text = document.getElementById(id).innerText;
+    		window.my_copy(text);
 			}
 		</script></main><footer>
 <div style="display: flex;justify-content: center;">

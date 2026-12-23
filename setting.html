@@ -6,7 +6,7 @@
 		<meta http-equiv="X-UA-Compatible" content="IE=edge" />
 		<link rel="stylesheet" href="/style.css">
 		<meta name="description" content="趣味プログラマー人間のホームページへ来てね">
-		<title>趣味プログラマー人間-</title>
+		<title>趣味プログラマー人間-設定</title>
 		<link rel="alternate" type="application/rss+xml" title="趣味プログラマー人間のホームページ" href="https://a.1spn.workers.dev/now_rss.xml">
 		<script defer type="module"	src="/script.js" ></script>
 		<meta name="google-site-verification" content="2fzWMwnm6Ni3SjJIUfw2ibt1j-UMgQ5rXe8K-PoUBSU" />
@@ -161,7 +161,7 @@
 <div style="display:flex;">
 <img style="width:50px;height:50px" src="img/setting.html.avif" class="svg_nocolor_no">
 <h2>
-	
+	設定
 </h2>
 </div>
 			<div class="pankuzu">
@@ -172,11 +172,13 @@
 					/
 				</span>
 				<a href="/setting.html">
-					
+					設定
 				</a>
 			</div>
 		</header>
-		<main><div data-pagefind-ignore>		<meta name="robots" content="noindex, nofollow">
+		<main>
+
+<div data-pagefind-ignore>		<meta name="robots" content="noindex, nofollow">
 			<form>
 				<label>
 					テーマ
@@ -195,13 +197,14 @@
 				</label>
 				<input type="checkbox" id="defolt">
 				<br>
-				<input onclick="ok()" type="button" value="決定">
+				<button onclick="ok()">
+					決定
+				</button>
 			</form>
 		 <script>
 			let color=document.getElementById("color").value;
 			let theme=document.getElementById("theme_").value;
 			let colorNV=document.getElementById("color");
-			let prok=document.getElementById("pr").checked;
 			let defolt=document.getElementById("defolt").checked;
 			function isDarkMode() {
 				return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
@@ -235,19 +238,10 @@
 			}
 			function ok()
 			{
-				prok=document.getElementById("pr").checked;
 				color=document.getElementById("color").value;
 				theme=document.getElementById("theme_").value
 				defolt=document.getElementById("defolt").checked;
 				localStorage.setItem("site_color",color);
-				if(prok)
-				{
-					localStorage.setItem("Site_pr","true")
-				}
-				else
-				{
-					localStorage.setItem("Site_pr","false")
-				}
 				if(theme=="light")
 				{
 					localStorage.setItem("site_dark","false");
@@ -280,7 +274,7 @@
 	お問い合わせ
 </a>
 <p>
-	S4.5.4_D2.6.3_A1.0.0_M1.3.4_G1.3.1_T1.1.1_R2.0.4_V1.1.0_2
+	S4.5.5_D2.6.3_A1.0.0_M1.3.4_G1.3.1_T1.1.2_R2.0.4_V1.1.0_2
 </p>
 </footer>
 </div>
